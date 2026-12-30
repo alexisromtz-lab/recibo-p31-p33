@@ -1,22 +1,17 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
+message: "Si usas este recibo, cita como se indica en RECIBO.md."
+type: report
 title: "Recibo Nivel 2 — Bloque P31–P33: V(a) como intersección completa de 16 puntos en P²"
-abstract: >-
-  Verificación computacional reproducible (Nivel 2, no un teorema) de que para
-  cada a = p/q en D, el conjunto V(a) ⊂ P² de 16 puntos es una intersección
-  completa saturada de dos cuárticas Q_x, Q_y con resolución libre mínima
-  0 → S(-8) → S(-4)² → S → R → 0 y función de Hilbert 1, 3, 6, 10, 13, 15, 16,
-  16, …, sobre muestras frescas disjuntas S26–S33 (unión acumulada 3,114 puntos
-  de D). Incluye extensión simbólica de gcd(Q_x,Q_y) = 1 en P¹(Q) y frontera
-  B = {0, 1, −1, ∞} con cardinales de unión 10, 4, 4, 7 (no multiplicidades);
-  control P26 discriminante (réplica 3/3, falsa hipótesis de muestra fresca
-  7/9). No se afirma para todo D. Texto CC BY 4.0; código MIT.
+version: 1.0.0
+date-released: 2026-12-30
+doi: 10.5281/zenodo.25799024
+url: "https://doi.org/10.5281/zenodo.25799024"
+repository-code: "https://github.com/alexisromtz-lab/recibo-p31-p33"
 authors:
-  - family-names: "Román Martínez"
-    given-names: "José Alexis"
+  - family-names: Román Martínez
+    given-names: José Alexis
     orcid: "https://orcid.org/0009-0001-9116-075X"
-version: "1.0.0"
-date-released: "2026-12-30"
+    affiliation: Independiente
 license: CC-BY-4.0
 keywords:
   - intersección completa
@@ -29,12 +24,11 @@ keywords:
   - verificación exacta
   - recibo reproducible
   - geometría proyectiva
-type: report
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25799025"
-    description: "Version 1.0.0 DOI"
-  - type: doi
-    value: "10.5281/zenodo.25799024"
-    description: "Concept DOI (all versions)"
-repository-code: "https://github.com/alexisromtz-lab/recibo-p31-p33"
+abstract: >-
+  Recibo Nivel 2 (verificación computacional con protocolo reproducible; no es
+  un teorema). Bloque P31–P33: V(a) como intersección completa saturada de 16
+  puntos en P², con resolución mínima, función de Hilbert, representación de Td
+  y carácter de w, verificado sobre muestras frescas disjuntas (S31–S33 = 804
+  puntos; unión acumulada 3,114 puntos de D, no para todo D). Incluye control
+  P26 y extensión simbólica de P33 para gcd(Q_x,Q_y)=1 en P¹(Q) y frontera
+  B = {0, 1, -1, ∞}.

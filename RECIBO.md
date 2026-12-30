@@ -1,19 +1,19 @@
 # Recibo Nivel 2 — Bloque P31–P33: `V(a)` como intersección completa de 16 puntos en `P²`
 
-**Estado:** FIRMADO (v1.0 post-DOI). Nivel 2 (Recibo). Publicado en Zenodo con
-DOI `10.5281/zenodo.25799025` (concepto `10.5281/zenodo.25799024`); el paquete
-depositado conserva la firma pre-DOI. No incorporado a `SHA256SUMS.txt`, no
+**Estado:** FIRMADO — versión 1.0.0 final. Depositado en Zenodo (DOI de
+concepto `10.5281/zenodo.25799024`); no incorporado a `SHA256SUMS.txt`; no
 cierra Pestaña 3 y no modifica `NOTA_2ADICO.md` ni `~/custodia-toolkit`.
 
-**Versión:** 1.0 (post-DOI; firmado).
+**Versión:** 1.0.0 (final; firmado).
 **Fecha de firma:** 2026-12-30.
-**Autor:** José Alexis Román Martínez (independiente).
-**Contacto:** alexis_romtz@hotmail.com · https://github.com/alexisromtz-lab.
-**DOI:** `10.5281/zenodo.25799025` (concepto `10.5281/zenodo.25799024`).
-**Repositorio:** https://github.com/alexisromtz-lab/recibo-p31-p33 (release `v1.0`).
-**Licencia:** texto CC-BY 4.0; código MIT (archivos `LICENSE` y
-`LICENSE-CC-BY-4.0.txt` incluidos en la raíz del paquete; reparto en
-`LICENSES.md`).
+**Autor:** José Alexis Román Martínez (independiente; ORCID
+`0009-0001-9116-075X`).
+**Contacto:** `alexis_romtz@hotmail.com`.
+**DOI:** `10.5281/zenodo.25799024` (DOI de concepto; el DOI de esta versión se
+enlaza desde el registro de Zenodo del concepto).
+**Repositorio:** https://github.com/alexisromtz-lab/recibo-p31-p33 (release
+`v1.0`).
+**Licencia:** texto CC-BY 4.0 (`LICENSE-CC-BY-4.0.txt`); código MIT (`LICENSE`).
 
 ---
 
@@ -259,30 +259,41 @@ Patrón reutilizable: forma fija + parámetro `a ∈ D`, sin reescribir el motor
 ## 10. Cómo citar
 
 José Alexis Román Martínez (2026). *Recibo Nivel 2 — Bloque P31–P33: `V(a)` como
-intersección completa de 16 puntos en `P²`*. Zenodo. DOI: `10.5281/zenodo.25799025` (concepto `10.5281/zenodo.25799024`).
+intersección completa de 16 puntos en `P²`*. Zenodo. Versión 1.0.0. DOI de
+concepto: `10.5281/zenodo.25799024` (https://doi.org/10.5281/zenodo.25799024).
 
 ---
 
 ## 11. Reproducibilidad en una línea
 
-Estado actual del borrador:
+Desde la raíz del paquete:
 
-`sha256sum -c SHA256SUMS.txt` → 20/20 OK (sellos previos intactos).
+```sh
+python3 -B verificar_recibo.py recibos/
+# RC 0: manifiesto, sellos 20/20, evidencia P26–P33 y estructura de recibos OK
 
-Para reproducir el bloque P31–P33: ejecutar dos veces cada
-`probe_conexiones31_z12.py`, `probe_conexiones32_z12.py` y
-`probe_conexiones33_z12.py` con
-`env PYTHONDONTWRITEBYTECODE=1 python3 -B` y comparar los JSON byte a byte con
-`cmp`. El envoltorio de un comando (`verificar_recibo.py recibos/`) y la prueba
-de mutación (`test_mutacion.py`) quedan pendientes de crear en el paquete; no se
-cita ningún resultado de ellos hasta que existan.
+python3 -B test_mutacion.py
+# RC 0: 4/4 casos sanos aceptados, 6/6 manipulaciones detectadas
+```
+
+Para la reproducción completa del bloque P26–P33 (re-ejecución en un
+directorio temporal y comparación byte a byte con los recibos congelados):
+
+```sh
+python3 -B verificar_recibo.py recibos/ --reproducir
+# RC 0: P26–P33 re-ejecutados byte a byte idénticos
+```
+
+`verificar_recibo.py recibos/` es la verificación rápida (hashes y estructura).
+Los sellos previos se verifican 20/20 OK (digest del manifiesto
+`8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5`).
 
 ---
 
 ## 12. Licencia
 
-Texto: CC-BY 4.0. Código: MIT. Pendiente de adjuntar `LICENSE` (MIT) y
-`LICENSE-CC-BY-4.0.txt` (CC-BY 4.0) en el paquete final.
+Texto: CC-BY 4.0 (`LICENSE-CC-BY-4.0.txt`). Código: MIT (`LICENSE`). Ambos
+archivos están incluidos en este paquete.
 
 ---
 
@@ -307,20 +318,14 @@ recibo `resultados/exploracion_caracter_w_32.json` SHA-256
 
 ---
 
-## 14. Firma y empaquetado
+## 14. Firma
 
-Estado del paquete v1.0 post-DOI: publicado en Zenodo (`10.5281/zenodo.25799025`, concepto
-`10.5281/zenodo.25799024`); repositorio y release `v1.0` en `https://github.com/alexisromtz-lab/recibo-p31-p33`. El paquete pre-DOI
-depositado en Zenodo está archivado con `RECIBO_P31_P33_v1.0_preDOI.sha256`.
+Firmado por: José Alexis Román Martínez, 2026-12-30.
+SHA-256 de este archivo antes de la firma: `828de4dbf50606e2e6061b96698f362f3e1bc2c801d23ac5923e1c32c0db4cf1`.
 
-- Firmado por: José Alexis Román Martínez, 2026-12-30.
-  SHA-256 de este archivo antes de esta firma post-DOI: `4c27a4c39f28e566fc32c58252243036f0bd1103b1c774e402b2c2686ed5637a`.
-  Clave GPG: no aplica.
-- Congelado el SHA-256 del recibo final post-DOI en `RECIBO_P31_P33_v1.0.sha256`
-  (fuera del recibo).
-- Paquete: `RECIBO.md`, `README.md`, `scripts/` (P26–P33 y árbol sellado para
-  reproducción), `receipts/` (JSON), `manifests/` (SHA-256), `LICENSE` (MIT),
-  `LICENSE-CC-BY-4.0.txt`, `LICENSES.md`, `CITATION.cff`, `.zenodo.json`,
-  `RELEASE_NOTES_v1.0.0.md`, `zenodo.md`; `MANIFIESTO.sha256` en la raíz cubre
-  todo el paquete.
-- No se toca `SHA256SUMS.txt`; no se cierra Pestaña 3 (abierta para P34).
+La integridad se ancla por SHA-256 y sellos externos; no se utiliza clave GPG
+en esta versión. El SHA-256 del archivo final firmado se congela fuera del
+recibo en `RECIBO_P31_P33.sha256`, en `manifests/RECIBO.sha256` y en
+`MANIFIESTO.sha256`. El depósito en Zenodo se realiza bajo el DOI de concepto
+`10.5281/zenodo.25799024`; el DOI de versión asignado por Zenodo figura en el
+registro del depósito y en la release `v1.0` del repositorio.
