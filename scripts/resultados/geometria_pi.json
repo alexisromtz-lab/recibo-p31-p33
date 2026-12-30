@@ -1,0 +1,122 @@
+{
+  "H4": 14400,
+  "figura_vertice_120": {
+    "aristas_vf": 6,
+    "vecinos": 4
+  },
+  "figura_vertice_600": {
+    "aristas_vf": 30,
+    "orbitas_aristas": [
+      30
+    ],
+    "vecinos": 12
+  },
+  "generadores": 4,
+  "rango_mod5": {
+    "120 base": 1200,
+    "120 trunc": 1206,
+    "600 base": 469,
+    "600 trunc": 506
+  },
+  "stab_120": {
+    "orden": 24,
+    "orden5": 0,
+    "ordenes": {
+      "1": 1,
+      "2": 9,
+      "3": 8,
+      "4": 6
+    }
+  },
+  "stab_600": {
+    "orden": 120,
+    "orden5": 24,
+    "ordenes": {
+      "1": 1,
+      "10": 24,
+      "2": 31,
+      "3": 20,
+      "5": 24,
+      "6": 20
+    }
+  },
+  "suma_vf_120_divisible_pi": false,
+  "suma_vf_120_entradas_no_divisibles_pi": 12,
+  "testigo_base": {
+    "aristas_c_por_concha": {
+      "(4, 0)|(4, 0)": 8,
+      "(4, 0)|(4, 4)": 17,
+      "(4, 0)|(8, 4)": 2,
+      "(4, 4)|(4, 4)": 4,
+      "(4, 4)|(8, 4)": 9,
+      "(4, 4)|(8, 8)": 10,
+      "(8, 4)|(8, 8)": 2,
+      "(8, 8)|(8, 8)": 5
+    },
+    "aristas_inducidas": 72,
+    "aristas_soporte": 57,
+    "aristas_vf_vecinos": 10,
+    "caracter_chi": {
+      "1": 120
+    },
+    "componentes": [
+      21
+    ],
+    "dim_span": 4,
+    "distancias": {
+      "(12, 12)": 4,
+      "(4, 0)": 72,
+      "(4, 4)": 69,
+      "(8, 12)": 7,
+      "(8, 4)": 26,
+      "(8, 8)": 32
+    },
+    "estabilizador_soporte_orden": 2,
+    "grados": {
+      "10": 2,
+      "11": 2,
+      "5": 6,
+      "6": 7,
+      "7": 3,
+      "9": 1
+    },
+    "grados_vf_vecinos": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      5
+    ],
+    "orbitas_K": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "rueda_W5": true,
+    "soporte_por_concha": {
+      "(4, 0)": 6,
+      "(4, 4)": 8,
+      "(8, 4)": 2,
+      "(8, 8)": 5
+    },
+    "vecinos_en_soporte": 6,
+    "vertices_soporte": 21
+  },
+  "testigo_vf": {
+    "aristas_vf": 30,
+    "equivariante_H3": 120,
+    "vertices_soporte": 12
+  }
+}

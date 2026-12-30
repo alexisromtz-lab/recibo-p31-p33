@@ -1,0 +1,102 @@
+{
+  "autotest": {
+    "casos": 2,
+    "ok": true
+  },
+  "conclusion_exploratoria": {
+    "candidatos": "El signo de la accion sobre o2 (via S3 en las 3 parejas 2+2) y det(g) coinciden entre si en los 24 elementos de Td y definen el caracter signo (12 elementos +1, 12 -1). No es el caracter de w.",
+    "caracter_de_w": "Bajo la accion firmada natural de grado 5, (g.v)_i = lambda_i^5 v_{pidx_g(i)}, w es invariante: g.w = w para los 24 elementos de Td y los 260 puntos de S32. Su caracter es el trivial.",
+    "multiplicidad": "En R_5 = S_5/I_5 (dim 15, isomorfo a la imagen de evaluacion de grado 5, complemento de span(w) en Q^16) el caracter trivial aparece con multiplicidad 1 y el signo con multiplicidad 0. En Q^16 el trivial aparece con multiplicidad 2 = 1 (en R_5) + 1 (span(w)); el signo con multiplicidad 0.",
+    "no_confirmatorio": "Esta exploracion solo fija la prediccion de H2 de P33; no cuenta como confirmacion. La confirmacion se hara sobre la muestra fresca S33."
+  },
+  "estatus": "exploracion_no_confirmatoria_en_solo_lectura_sobre_S32_ya_medida",
+  "exploracion": "exploracion_caracter_w_32",
+  "identidades_grupo_Td": {
+    "det_g_igual_signo_pi_o2": 24,
+    "det_g_igual_signo_s3_parejas": 24,
+    "distribucion_det": {
+      "+1": 12,
+      "-1": 12
+    },
+    "elementos_Td": 24,
+    "perfiles": {
+      "(1,1,1,1)": 1,
+      "(1,1,2)": 6,
+      "(1,3)": 8,
+      "(2,2)": 3,
+      "(4)": 6
+    }
+  },
+  "motor": {
+    "importado": "probe_conexiones32_z12.py",
+    "sha256_p31": "db680d6e56c5af21c155284162d15d676b9c2f6244797f367108f57e65d4f1ed",
+    "sha256_p32": "65c0f4617fbbf7c0ae2cd75c817bec6606a4df1f3c74644c006cd89fe99f312b",
+    "sha256_recibo_p31": "ebebbe83fef71d196af758f18d3052669193448e1d79eb2b64c637bc535aba35",
+    "sha256_recibo_p32": "be4caa9e5b2fca34c9ce72c32222f35b3b5dbaefebf64aaed203a74d7c38955d"
+  },
+  "observaciones": {
+    "comprobaciones_invarianza_firmada": 99840,
+    "errores_invarianza_firmada": 0,
+    "errores_ortogonalidad": 0,
+    "errores_rango5": 0,
+    "errores_w_nulo": 0,
+    "multiplicidades_observadas": {
+      "Q16_signo": {
+        "0": 260
+      },
+      "Q16_trivial": {
+        "2": 260
+      },
+      "R5_signo": {
+        "0": 260
+      },
+      "R5_trivial": {
+        "1": 260
+      }
+    },
+    "puntos": 260,
+    "puntos_donde_linea_plana_no_se_preserva": 260,
+    "puntos_donde_linea_plana_se_preserva": 0,
+    "ratios_firmados": {
+      "+1": 99840
+    },
+    "traza_Q16_igual_tabla_P32": true,
+    "traza_R5_por_perfil": {
+      "(1,1,1,1)": {
+        "15": 260
+      },
+      "(1,1,2)": {
+        "3": 1560
+      },
+      "(1,3)": {
+        "0": 2080
+      },
+      "(2,2)": {
+        "-1": 780
+      },
+      "(4)": {
+        "-1": 1560
+      }
+    }
+  },
+  "puntos": {
+    "R": 130,
+    "R_reciproco": 130,
+    "S32": 260
+  },
+  "sellos": {
+    "intactos": true,
+    "verificados_antes": {
+      "archivo": "SHA256SUMS.txt",
+      "lineas": 20,
+      "ok": true,
+      "sha256_sums": "8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5"
+    },
+    "verificados_despues": {
+      "archivo": "SHA256SUMS.txt",
+      "lineas": 20,
+      "ok": true,
+      "sha256_sums": "8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5"
+    }
+  }
+}

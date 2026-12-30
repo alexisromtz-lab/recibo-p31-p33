@@ -1,0 +1,31 @@
+{
+  "title": "Recibo Nivel 2 — Bloque P31–P33: V(a) como intersección completa de 16 puntos en P²",
+  "description": "<p><strong>Recibo Nivel 2 (verificación computacional con protocolo reproducible; no es un teorema).</strong> Para cada a = p/q en D (q &gt; 0, gcd(p,q) = 1, p ≠ 0, ±q), el conjunto V(a) ⊂ P² de 16 puntos es o1 ∪ o2, con o1 la órbita de (p,q,q) bajo el grupo tetraédrico Td (12 puntos) y o2 la órbita de (−2q,−2q,−2q) (4 puntos). Sobre muestras frescas disjuntas, P31–P33 certifica que V(a) es una intersección completa saturada de dos cuárticas Q_x, Q_y en P², con resolución libre mínima 0 → S(−8) → S(−4)² → S → R → 0 y función de Hilbert 1, 3, 6, 10, 13, 15, 16, 16, … (estable en 16 desde grado 6); el único peso de grado 5 (r_5 = 15) es explícito, no nulo, Td-equivariante y de carácter trivial; y la representación de Td sobre I_4 = span{Q_x,Q_y} es la irreducible de partición (2,2), con núcleo V4 e imagen de orden 6 (≅ S3).</p>\n\n<p><strong>Alcance exacto.</strong> La unión acumulada certificada es de 3,114 puntos de D: 962 de la cadena cerrada previa y 2,152 de S26–S33 (S27–S33 aportan 1,896 y S31–S33, objeto directo de este bloque, 804 = 284 + 260 + 260). Cada muestra fresca es disjunta por certificado de las anteriores. No se afirma para todo D.</p>\n\n<p><strong>Extensión simbólica y frontera.</strong> La extensión simbólica de P33 certifica gcd(Q_x,Q_y) = 1 para todo [p:q] en P¹(Q); el lugar excepcional donde o1 ∪ o2 deja de tener 16 puntos distintos es exactamente la frontera B = {0, 1, −1, ∞}, raíces de p q (p²−q²). Los cardinales de unión en B son 10, 4, 4, 7; son los tamaños de o1 ∪ o2 = V(a) en los cuatro puntos excepcionales, no multiplicidades de una saturación, y no se afirma la partición de multiplicidades de intersección en B.</p>\n\n<p><strong>Protocolo.</strong> Pre-registro congelado por SHA-256 por probe; muestras frescas disjuntas; doble ejecución byte a byte (cmp, RC 0); stdlib pura (int/Fraction/Z[φ]), cero float, cero red, cero reloj; sha256sum -c SHA256SUMS.txt 20/20 OK antes y después de cada probe (digest del manifiesto 8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5). Control P26: réplica 3/3 verificada; hipótesis de muestra fresca refutada 7/9 sin cambiar el pre-registro, lo que muestra que el protocolo discrimina.</p>\n\n<p><strong>Límites y lo que no se afirma.</strong> Este recibo no es un teorema universal sobre todo D; la uniformidad de rangos, las tablas de representación de Td y el carácter de w están verificados sobre S27–S33, no cerrados simbólicamente para todo D. No es auditoría de seguridad, no es física, no reclama novedad, prioridad ni licencia, y no cierra Pestaña 3 ni modifica NOTA_2ADICO.md, SHA256SUMS.txt ni custodia-toolkit. Texto CC-BY 4.0; código MIT.</p>",
+  "creators": [
+    {
+      "name": "Román Martínez, José Alexis",
+      "affiliation": "Independiente",
+      "orcid": "0009-0001-9116-075X"
+    }
+  ],
+  "keywords": [
+    "intersección completa",
+    "16 puntos en P²",
+    "cuárticas",
+    "función de Hilbert",
+    "resolución mínima",
+    "grupo tetraédrico Td",
+    "representación (2,2)",
+    "verificación exacta",
+    "recibo reproducible",
+    "geometría proyectiva"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "publication_date": "2026-12-30",
+  "version": "1.0.0",
+  "language": "spa",
+  "notes": "Recibo Nivel 2 (no es un paper ni un teorema). Versión 1.0.0 publicada en Zenodo: DOI de versión 10.5281/zenodo.25799025 (concepto 10.5281/zenodo.25799024). El archivo depositado en Zenodo es el paquete pre-DOI (RECIBO.md con firma pre-DOI y RECIBO_P31_P33_v1.0_preDOI.sha256); la versión post-DOI del recibo está en el repositorio https://github.com/alexisromtz-lab/recibo-p31-p33 (release v1.0). Evidencia congelada P26–P33 (RECIBO.md §13): muestras S26–S33 = 2,152 puntos frescos; unión acumulada 3,114 puntos (no para todo D). Sellos: sha256sum -c SHA256SUMS.txt 20/20 OK (copia sin modificar en scripts/ y manifests/); digest de SHA256SUMS.txt 8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5. Control P26: 3/3 réplica verificada, 7/9 muestra fresca refutada. Licencias: texto, datos, recibos y manifiestos CC-BY 4.0; código MIT (LICENSE, LICENSE-CC-BY-4.0.txt, LICENSES.md incluidos)."
+}

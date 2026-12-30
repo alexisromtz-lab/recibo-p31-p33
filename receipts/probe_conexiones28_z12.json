@@ -1,0 +1,281 @@
+{
+  "autotest": {
+    "casos": 4,
+    "ok": true
+  },
+  "conclusiones": [
+    "S28: R=136, R^R=136, S=272, disjunta de 962 previos, S26 (256) y S27 (276); union previa 1494.",
+    "H_INCIDENCIA_PROYECTIVA_28: H_INCIDENCIA_PROYECTIVA_28_VERIFICADA.",
+    "H_RAZON_CRUZADA_28: H_RAZON_CRUZADA_28_VERIFICADA.",
+    "H_DUAL_INCIDENCIA_28: H_DUAL_INCIDENCIA_28_VERIFICADA.",
+    "H_SOMBRA_REDUCCION_28: H_SOMBRA_REDUCCION_28_VERIFICADA."
+  ],
+  "definiciones": {
+    "H_DUAL_INCIDENCIA_28": "Las 90 rectas como 90 puntos duales: pesos de pares 6 para las 6 ricas y 1 para las 84 simples; rectas duales de o2 con 9 puntos y de o1 con 13; tipos duales 6 ricos (o1,o1,o2,o2), 24 simples (o1,o2), 60 simples (o1,o1); recuentos globales pre-registrados.",
+    "H_INCIDENCIA_PROYECTIVA_28": "V(a) da 16 puntos en P^2: o1=12, o2=4; seis rectas ricas fijas RICH con 2 o2 y 2 o1 cada una; cada o2 en 3 ricas y cada o1 en 1; 90 rectas (6 ricas de 4 puntos con peso 6 y 84 simples de 2 puntos con peso 1); 24 ternas colineales solo en las ricas; recuentos globales pre-registrados.",
+    "H_RAZON_CRUZADA_28": "Parametro t en cada recta rica (x/y, z/x o y/x segun la recta); los cuatro valores son {1,-1,a,-a}; la razon cruzada ordenada pertenece a la orbita anharmonica O(lambda) de lambda=((a-1)/(a+1))^2, de tamano 6, invariante bajo a->-a y a->1/a.",
+    "H_SOMBRA_REDUCCION_28": "Reduccion de los 16 representantes primitivos modulo cada primo de frontera ell y particion por imagen proyectiva en P^2(F_ell): tabla exacta de multiplicidades segun ell=2 y paridad, o ell impar dividiendo p, q, p-q o p+q."
+  },
+  "h_dual_incidencia_28": {
+    "agregado": {
+      "dual_incidencias_o1_totales": 42432,
+      "dual_incidencias_o2_totales": 9792,
+      "dual_incidencias_totales": 52224,
+      "dual_lineas_o1_totales": 3264,
+      "dual_lineas_o2_totales": 1088,
+      "dual_tipos": {
+        "o1 o1": 16320,
+        "o1 o1 o2 o2": 1632,
+        "o1 o2": 6528
+      },
+      "ejemplos_error": [],
+      "errores_dual_incidencias": 0,
+      "errores_dual_recuento": 0,
+      "errores_dual_tam": 0,
+      "errores_dual_tipo": 0,
+      "recuentos_esperados": {
+        "dual_incidencias_o1": 42432,
+        "dual_incidencias_o2": 9792,
+        "dual_incidencias_total": 52224,
+        "dual_lineas_o1": 3264,
+        "dual_lineas_o2": 1088,
+        "dual_ricos": 1632,
+        "dual_simples_o1o1": 16320,
+        "dual_simples_o1o2": 6528
+      }
+    },
+    "condiciones": {
+      "clasificacion_dual_6_24_60": true,
+      "dual_pesos_6_6_y_1_84": true,
+      "incidencias_dual_192": true,
+      "lineas_duales_tam_9_o2_y_13_o1": true,
+      "recuentos_dual": true
+    },
+    "veredicto": "H_DUAL_INCIDENCIA_28_VERIFICADA"
+  },
+  "h_incidencia_proyectiva_28": {
+    "agregado": {
+      "clases_totales": 4352,
+      "ejemplos_error": [],
+      "errores_clases": 0,
+      "errores_hist_pesos": 0,
+      "errores_incidencia_ricas": 0,
+      "errores_o2_colineales": 0,
+      "errores_peso_vs_puntos": 0,
+      "errores_rectas_90": 0,
+      "errores_rica_composicion": 0,
+      "errores_rica_tam": 0,
+      "errores_ricas_conjunto": 0,
+      "errores_tam_lineas": 0,
+      "errores_ternas": 0,
+      "incidencias_ricas_totales": 6528,
+      "o1_total": 3264,
+      "o2_total": 1088,
+      "pares_totales": 32640,
+      "puntos": 272,
+      "rectas_distintas_totales": 24480,
+      "rectas_ricas_totales": 1632,
+      "rectas_simples_totales": 22848,
+      "recuentos_esperados": {
+        "clases": 4352,
+        "incidencias_ricas": 6528,
+        "o1": 3264,
+        "o2": 1088,
+        "pares": 32640,
+        "puntos": 272,
+        "rectas_distintas": 24480,
+        "rectas_ricas": 1632,
+        "rectas_simples": 22848,
+        "ternas": 6528
+      },
+      "ternas_totales": 6528
+    },
+    "condiciones": {
+      "S28_cerrada_reciproco_signo": true,
+      "S28_disjunta_previa_1494": true,
+      "clases_16_en_todos": true,
+      "composicion_S28_272": true,
+      "incidencia_puntos_ricas_3_y_1": true,
+      "o2_sin_tres_colineales": true,
+      "rectas_90_y_hist_pesos": true,
+      "rectas_con_4_o_2_puntos": true,
+      "recuentos_geometria": true,
+      "ricas_fijas_tam_y_composicion": true,
+      "ternas_24_solo_ricas": true
+    },
+    "veredicto": "H_INCIDENCIA_PROYECTIVA_28_VERIFICADA"
+  },
+  "h_razon_cruzada_28": {
+    "agregado": {
+      "chequeos_cr": 1632,
+      "chequeos_invarianza": 544,
+      "chequeos_orbita": 272,
+      "chequeos_parametros": 1632,
+      "ejemplos_error": [],
+      "errores_cr": 0,
+      "errores_invarianza": 0,
+      "errores_orbita_tam": 0,
+      "errores_parametros": 0,
+      "recuentos_esperados": {
+        "chequeos_cr": 1632,
+        "chequeos_invarianza": 544,
+        "chequeos_orbita": 272,
+        "chequeos_parametros": 1632
+      }
+    },
+    "condiciones": {
+      "cr_en_orbita_anharmonica": true,
+      "invarianza_signo_reciproco": true,
+      "orbita_tamano_6": true,
+      "parametros_pm1_pma": true
+    },
+    "veredicto": "H_RAZON_CRUZADA_28_VERIFICADA"
+  },
+  "h_sombra_reduccion_28": {
+    "agregado": {
+      "casos_por_categoria": {
+        "2_ambos_impares": 84,
+        "2_exactamente_uno_par": 188,
+        "p": 266,
+        "p_mas_q": 388,
+        "p_menos_q": 388,
+        "q": 266
+      },
+      "casos_sombra": 1580,
+      "ejemplos_error": [],
+      "errores_categoria_sombra": 0,
+      "errores_sombra": 0,
+      "errores_sombra_cero": 0,
+      "patrones_observados": {
+        "2_ambos_impares": {
+          "((16, 1),)": 84
+        },
+        "2_exactamente_uno_par": {
+          "((4, 4),)": 188
+        },
+        "p": {
+          "((1, 4), (2, 6))": 266
+        },
+        "p_mas_q": {
+          "((4, 4),)": 388
+        },
+        "p_menos_q": {
+          "((4, 4),)": 388
+        },
+        "q": {
+          "((1, 4), (4, 3))": 266
+        }
+      }
+    },
+    "condiciones": {
+      "categorias_en_tabla": true,
+      "particiones_por_categoria_0_errores": true,
+      "sin_imagenes_nulas": true
+    },
+    "tabla_esperada": {
+      "2_ambos_impares": [
+        [
+          16,
+          1
+        ]
+      ],
+      "2_exactamente_uno_par": [
+        [
+          4,
+          4
+        ]
+      ],
+      "p": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "p_mas_q": [
+        [
+          4,
+          4
+        ]
+      ],
+      "p_menos_q": [
+        [
+          4,
+          4
+        ]
+      ],
+      "q": [
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    "veredicto": "H_SOMBRA_REDUCCION_28_VERIFICADA"
+  },
+  "motor": {
+    "importado": "probe_conexiones27_z12.py",
+    "nota": "P28 importa P27 (que importa P26 y este solo importa comun.py); no importa P6/P7/P14/P17/P19/P20/P21/P22/P23/P25.",
+    "sha256_comun": "442d29c052dc975e4b8dacae88d94a8b2e18b7ae82177f552da4948192107bb6",
+    "sha256_comun_esperado": "442d29c052dc975e4b8dacae88d94a8b2e18b7ae82177f552da4948192107bb6",
+    "sha256_p26": "957c922c04692f269ca1a1881344195c2637e9236f7b47865f79b586489964d7",
+    "sha256_p26_esperado": "957c922c04692f269ca1a1881344195c2637e9236f7b47865f79b586489964d7",
+    "sha256_p27": "5b090a8c3b305c1e2100c197ccf36e4483abede4eda975f31a333c636d8fd0a0",
+    "sha256_p27_esperado": "5b090a8c3b305c1e2100c197ccf36e4483abede4eda975f31a333c636d8fd0a0"
+  },
+  "muestra": {
+    "R": 136,
+    "R_interseccion_R_reciproco": 0,
+    "R_reciproco": 136,
+    "S": 272,
+    "S_interseccion_S26": 0,
+    "S_interseccion_S27": 0,
+    "S_interseccion_previa_1494": 0,
+    "S_interseccion_previa_962": 0,
+    "definicion_R": "1<=q<=10, 166<=|p|<=176, gcd(|p|,q)=1, p/q en D.",
+    "definicion_S": "R union R^R, reciproco normalizado con q'>0.",
+    "paridades": {
+      "ambos_impares": 84,
+      "denominador_par": 94,
+      "numerador_par": 94
+    },
+    "signos": {
+      "+": 136,
+      "-": 136
+    }
+  },
+  "probe": "probe_conexiones28_z12",
+  "proposicion": {
+    "alcance_editorial": "No se modifica NOTA_2ADICO.md, SHA256SUMS.txt, custodia-toolkit ni recibos antiguos; no se anaden probes/recibos al manifiesto; no se integra 2.10/2.11; no se publica Faro/Cuerpo; no se cierra Pestana 3.",
+    "lectura": "La lectura abre una dimension proyectiva nueva: la incidencia en P^2, su dual, la razon cruzada anharmonica en P^1 y las sombras proyectivas modulo primos de frontera. Las leyes se confirman o refutan exclusivamente sobre S28; no se afirma equivalencia con otras geometrias ni se publica nada.",
+    "tesis": [
+      "H_INCIDENCIA_PROYECTIVA_28: V(a) se lee como una configuracion de 16 puntos en P^2 con seis rectas ricas fijas (2 o2 + 2 o1 cada una), 90 rectas distintas y 24 ternas colineales, todas en las ricas.",
+      "H_RAZON_CRUZADA_28: en cada recta rica los parametros son {1,-1,a,-a}; la razon cruzada ordenada cae en la orbita anharmonica de lambda=((a-1)/(a+1))^2, de tamano 6, invariante bajo -a y 1/a.",
+      "H_DUAL_INCIDENCIA_28: la configuracion dual de 90 puntos tiene pesos 6/1, lineas duales de 9 puntos para o2 y 13 para o1, y tipos 6 ricos, 24 simples o1-o2 y 60 simples o1-o1.",
+      "H_SOMBRA_REDUCCION_28: la reduccion modulo cada primo de frontera produce particiones proyectivas exactas dependientes solo de si ell=2 (paridad) o ell impar divide p, q, p-q o p+q."
+    ],
+    "tipo": "probe_exploratorio_con_pre_registro"
+  },
+  "sellos": {
+    "intactos": true,
+    "verificados_antes": {
+      "archivo": "SHA256SUMS.txt",
+      "lineas": 20,
+      "ok": true,
+      "sha256_sums": "8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5"
+    },
+    "verificados_despues": {
+      "archivo": "SHA256SUMS.txt",
+      "lineas": 20,
+      "ok": true,
+      "sha256_sums": "8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5"
+    }
+  }
+}

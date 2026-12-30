@@ -1,0 +1,942 @@
+{
+  "autotest": {
+    "casos": 5,
+    "ok": true
+  },
+  "conclusiones": [
+    "S33: R=130, R^R=130, S=260, disjunta de previa_2854 (previa_2594+S32), EXPLORADOS_31 y EXPLORADOS_POST_31; denominadores en [31,274], 21 valores; paridades 92/92/76; signos +130/-130.",
+    "H_SATURACION_BEZOUT_33: H_SATURACION_BEZOUT_33_VERIFICADA.",
+    "H_CARACTER_W_33: H_CARACTER_W_33_VERIFICADA.",
+    "H_UNIFORMIDAD_RANGO_MAYOR_33: H_UNIFORMIDAD_RANGO_MAYOR_33_VERIFICADA.",
+    "H_RECIPROCIDAD_33: H_RECIPROCIDAD_33_VERIFICADA.",
+    "H_LUGAR_EXCEPCIONAL_33: H_LUGAR_EXCEPCIONAL_33_VERIFICADA."
+  ],
+  "definiciones": {
+    "H_CARACTER_W_33": "w no nulo, ortogonal a S_5 con r_5=15 (relacion unica); w_{u_j}=lambda_i w_{u_i} bajo Td; accion firmada de grado 5 fija w (caracter trivial); traza R_5 por perfil (15,-1,3,-1,0); multiplicidades R_5 trivial 1/signo 0 y Q^16 trivial 2/signo 0.",
+    "H_LUGAR_EXCEPCIONAL_33": "Identidades simbolicas de Q_x,Q_y; gcd(Q_x,Q_y)=1 en todo P^1; 16 puntos distintos si y solo si p q (p^2-q^2)!=0; frontera {0,1,-1,infinito} con cardinales de union 10,4,4,7.",
+    "H_RECIPROCIDAD_33": "S33 cerrada por a->1/a en 130 pares sin puntos fijos; signatura estructural identica en cada par.",
+    "H_SATURACION_BEZOUT_33": "Para todo a en S33: Q_x=(y^2-z^2)D_x, Q_y=(x^2-z^2)D_y, gcd(Q_x,Q_y)=1 certificado por rango 3, no proporcionalidad y no divisibilidad por las lineas; X tiene 16 puntos distintos (12+4); Q_x,Q_y se anulan en X; r_12=r_13=r_14=16 y dim I_d=75,89,104 en d=12,13,14.",
+    "H_UNIFORMIDAD_RANGO_MAYOR_33": "Rangos d=0..11 =1,3,6,10,13,15,16,...; dim I_d d=0..14 =0,0,0,0,2,6,12,20,29,39,50,62,75,89,104; Koszul exacto d=8..11 con rangos de mapa 29,39,50,62 y resolucion minima 0->S(-8)->S(-4)^2->S->R->0; representacion Td d=6..10 con las tablas de P32."
+  },
+  "h_caracter_w_33": {
+    "agregado": {
+      "comprobaciones_w_equiv": 99840,
+      "comprobaciones_w_invar": 99840,
+      "errores_w_equiv": 0,
+      "errores_w_invar": 0,
+      "errores_w_nulo": 0,
+      "errores_w_orth": 0,
+      "errores_w_traza": 0,
+      "multiplicidades_observadas": {
+        "Q16_signo": {
+          "0": 260
+        },
+        "Q16_trivial": {
+          "2": 260
+        },
+        "R5_signo": {
+          "0": 260
+        },
+        "R5_trivial": {
+          "1": 260
+        }
+      },
+      "puntos": 260,
+      "tabla_traza_Q16_esperada": {
+        "(1,1,1,1)": 16,
+        "(1,1,2)": 4,
+        "(1,3)": 1,
+        "(2,2)": 0,
+        "(4)": 0
+      },
+      "tabla_traza_R5_esperada": {
+        "(1,1,1,1)": 15,
+        "(1,1,2)": 3,
+        "(1,3)": 0,
+        "(2,2)": -1,
+        "(4)": -1
+      },
+      "traza_R5_observada_por_perfil": {
+        "(1,1,1,1)": {
+          "15": 260
+        },
+        "(1,1,2)": {
+          "3": 1560
+        },
+        "(1,3)": {
+          "0": 2080
+        },
+        "(2,2)": {
+          "-1": 780
+        },
+        "(4)": {
+          "-1": 1560
+        }
+      }
+    },
+    "condiciones": {
+      "S33_260": true,
+      "S33_cerrada_reciproco_signo": true,
+      "S33_disjunta_explorados_31_y_post": true,
+      "S33_disjunta_previa_2854": true,
+      "accion_Td_sobre_puntos_permutacion": true,
+      "caracter_trivial_w": true,
+      "equivarianza_Td": true,
+      "multiplicidades_observadas": true,
+      "tabla_traza_R5_por_perfil": true,
+      "w_no_nulo_y_relacion_unica": true
+    },
+    "veredicto": "H_CARACTER_W_33_VERIFICADA"
+  },
+  "h_lugar_excepcional_33": {
+    "agregado": {
+      "factorizacion_simbolica": {
+        "Qx_desarrollo": "A x^2 y^2 - A x^2 z^2 - B y^4 + B z^4",
+        "Qx_igual_factor": true,
+        "Qy_desarrollo": "A x^2 y^2 - B x^4 - A y^2 z^2 + B z^4",
+        "Qy_igual_factor": true
+      },
+      "frontera": [
+        {
+          "gcd_cert": {
+            "dx_xz_no_nulo": true,
+            "dx_yz_no_nulo": true,
+            "dy_xz_no_nulo": true,
+            "dy_yz_no_nulo": true,
+            "factorizacion": true,
+            "irreducibles_rango3": true,
+            "lineas_distintas": true,
+            "no_proporcionales": true
+          },
+          "gcd_uno": true,
+          "inter": 0,
+          "o1": 6,
+          "o2": 4,
+          "p": 0,
+          "q": 1,
+          "union": 10
+        },
+        {
+          "gcd_cert": {
+            "dx_xz_no_nulo": true,
+            "dx_yz_no_nulo": true,
+            "dy_xz_no_nulo": true,
+            "dy_yz_no_nulo": true,
+            "factorizacion": true,
+            "irreducibles_rango3": true,
+            "lineas_distintas": true,
+            "no_proporcionales": true
+          },
+          "gcd_uno": true,
+          "inter": 4,
+          "o1": 4,
+          "o2": 4,
+          "p": 1,
+          "q": 1,
+          "union": 4
+        },
+        {
+          "gcd_cert": {
+            "dx_xz_no_nulo": true,
+            "dx_yz_no_nulo": true,
+            "dy_xz_no_nulo": true,
+            "dy_yz_no_nulo": true,
+            "factorizacion": true,
+            "irreducibles_rango3": true,
+            "lineas_distintas": true,
+            "no_proporcionales": true
+          },
+          "gcd_uno": true,
+          "inter": 4,
+          "o1": 4,
+          "o2": 4,
+          "p": -1,
+          "q": 1,
+          "union": 4
+        },
+        {
+          "gcd_factorizacion_q0": true,
+          "gcd_testigos_q0": {
+            "x_m_z_no_divide_Qx": true,
+            "x_no_divide_Qy": true,
+            "x_p_z_no_divide_Qx": true,
+            "y_m_z_no_divide_Qy": true,
+            "y_no_divide_Qx": true,
+            "y_p_z_no_divide_Qy": true
+          },
+          "gcd_uno": true,
+          "inter": 0,
+          "o1": 3,
+          "o2": 4,
+          "p": 1,
+          "q": 0,
+          "union": 7
+        }
+      ],
+      "identidades_cuadricas": {
+        "A": "p^2 + q^2",
+        "A_mas_B": "p^2 + 2 q^2",
+        "A_menos_B": "p^2",
+        "B": "q^2",
+        "checks": {
+          "A_es_p2_mas_q2": true,
+          "A_mas_B_es_p2_mas_2q2": true,
+          "A_menos_B_es_p2": true,
+          "B_es_q2": true,
+          "det_Dx_Dy_es_A_B2": true
+        },
+        "det_Dx_Dy": "A B^2 = (p^2 + q^2) q^4 = p^2 q^4 + q^6"
+      },
+      "lectura": "gcd(Q_x,Q_y)=1 para todo [p:q] en P^1(Q); el lugar excepcional de gcd es vacio. La condicion de 16 puntos distintos en o1 union o2 falla exactamente en B={0,1,-1,infinito}, raices de p q (p^2-q^2). En B los cardinales de la union son 10,4,4,7. Para todo a en D, Bezout y saturacion dan el enunciado exacto uniforme; en B no se afirma la particion de multiplicidades.",
+      "polinomio_excepcional": {
+        "coeficientes": [
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            1,
+            3,
+            -1
+          ]
+        ],
+        "expresion": "p^3 q - p q^3",
+        "factorizacion": "p*q*(p-q)*(p+q)",
+        "raices_proyectivas": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "testigos_no_raiz": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    "condiciones": {
+      "factorizacion_simbolica_cuarticas": true,
+      "frontera_cuenta_exacta": true,
+      "gcd_en_frontera": true,
+      "identidades_cuadricas_simbolicas": true,
+      "polinomio_excepcional_factorizado": true
+    },
+    "veredicto": "H_LUGAR_EXCEPCIONAL_33_VERIFICADA"
+  },
+  "h_reciprocidad_33": {
+    "agregado": {
+      "discrepancias_signatura": 0,
+      "pares": 130,
+      "puntos_con_signatura": 260,
+      "puntos_fijos": 0,
+      "reciprocos_ausentes": 0
+    },
+    "condiciones": {
+      "S33_260": true,
+      "S33_cerrada_reciproca": true,
+      "S33_cerrada_reciproco_signo": true,
+      "S33_disjunta_explorados_31_y_post": true,
+      "S33_disjunta_previa_2854": true,
+      "accion_Td_sobre_puntos_permutacion": true,
+      "signaturas_reciprocas_iguales": true
+    },
+    "veredicto": "H_RECIPROCIDAD_33_VERIFICADA"
+  },
+  "h_saturacion_bezout_33": {
+    "agregado": {
+      "dims_d12_d14": {
+        "12": {
+          "75": 260
+        },
+        "13": {
+          "89": 260
+        },
+        "14": {
+          "104": 260
+        }
+      },
+      "dims_esperadas": {
+        "12": 75,
+        "13": 89,
+        "14": 104
+      },
+      "ejemplos_error": [],
+      "errores_base": 0,
+      "errores_distintos": 0,
+      "errores_gcd_factorizacion": 0,
+      "errores_gcd_irreducibles": 0,
+      "errores_gcd_lineas": 0,
+      "errores_gcd_no_prop": 0,
+      "errores_gcd_restr": 0,
+      "errores_orbitas": 0,
+      "errores_rank_d12_d14": 0,
+      "errores_vanishing": 0,
+      "fallbacks_rank_total": 0,
+      "primo_modular": 1000000007,
+      "puntos": 260,
+      "ranks_d12_d14": {
+        "12": {
+          "16": 260
+        },
+        "13": {
+          "16": 260
+        },
+        "14": {
+          "16": 260
+        }
+      }
+    },
+    "condiciones": {
+      "S33_260": true,
+      "S33_cerrada_reciproco_signo": true,
+      "S33_disjunta_explorados_31_y_post": true,
+      "S33_disjunta_previa_2854": true,
+      "accion_Td_sobre_puntos_permutacion": true,
+      "clases_base_16": true,
+      "cuarticas_anulan_en_X": true,
+      "dimensiones_d12_d14": true,
+      "gcd_unitario_por_certificado": true,
+      "rangos_d12_d14_16": true
+    },
+    "veredicto": "H_SATURACION_BEZOUT_33_VERIFICADA"
+  },
+  "h_uniformidad_rango_mayor_33": {
+    "agregado": {
+      "betti_minima": [
+        {
+          "beta": 1,
+          "grado": 0
+        },
+        {
+          "beta": 2,
+          "grado": 4
+        },
+        {
+          "beta": 1,
+          "grado": 8
+        }
+      ],
+      "checks_koszul": 5200,
+      "det_R_global_esperado": {
+        "1": 6240
+      },
+      "det_R_global_observado": {
+        "10": {
+          "1": 6240
+        },
+        "6": {
+          "1": 6240
+        },
+        "7": {
+          "1": 6240
+        },
+        "8": {
+          "1": 6240
+        },
+        "9": {
+          "1": 6240
+        }
+      },
+      "dims_esperadas": {
+        "0": 0,
+        "1": 0,
+        "10": 50,
+        "11": 62,
+        "12": 75,
+        "13": 89,
+        "14": 104,
+        "2": 0,
+        "3": 0,
+        "4": 2,
+        "5": 6,
+        "6": 12,
+        "7": 20,
+        "8": 29,
+        "9": 39
+      },
+      "dims_por_grado": {
+        "0": {
+          "0": 260
+        },
+        "1": {
+          "0": 260
+        },
+        "10": {
+          "50": 260
+        },
+        "11": {
+          "62": 260
+        },
+        "12": {
+          "75": 260
+        },
+        "13": {
+          "89": 260
+        },
+        "14": {
+          "104": 260
+        },
+        "2": {
+          "0": 260
+        },
+        "3": {
+          "0": 260
+        },
+        "4": {
+          "2": 260
+        },
+        "5": {
+          "6": 260
+        },
+        "6": {
+          "12": 260
+        },
+        "7": {
+          "20": 260
+        },
+        "8": {
+          "29": 260
+        },
+        "9": {
+          "39": 260
+        }
+      },
+      "ejemplos_error": [],
+      "errores_koszul": 0,
+      "errores_mapa": 0,
+      "errores_ranks": 0,
+      "errores_rep_det_R": 0,
+      "errores_rep_rho_I": 0,
+      "errores_rep_rho_R": 0,
+      "fallbacks_rank_total": 0,
+      "map_ranks_esperados": {
+        "10": 50,
+        "11": 62,
+        "8": 29,
+        "9": 39
+      },
+      "map_ranks_observados": {
+        "10": {
+          "50": 260
+        },
+        "11": {
+          "62": 260
+        },
+        "8": {
+          "29": 260
+        },
+        "9": {
+          "39": 260
+        }
+      },
+      "puntos": 260,
+      "ranks_esperados": {
+        "0": 1,
+        "1": 3,
+        "10": 16,
+        "11": 16,
+        "12": 16,
+        "13": 16,
+        "14": 16,
+        "2": 6,
+        "3": 10,
+        "4": 13,
+        "5": 15,
+        "6": 16,
+        "7": 16,
+        "8": 16,
+        "9": 16
+      },
+      "ranks_por_grado": {
+        "0": {
+          "1": 260
+        },
+        "1": {
+          "3": 260
+        },
+        "10": {
+          "16": 260
+        },
+        "11": {
+          "16": 260
+        },
+        "12": {
+          "16": 260
+        },
+        "13": {
+          "16": 260
+        },
+        "14": {
+          "16": 260
+        },
+        "2": {
+          "6": 260
+        },
+        "3": {
+          "10": 260
+        },
+        "4": {
+          "13": 260
+        },
+        "5": {
+          "15": 260
+        },
+        "6": {
+          "16": 260
+        },
+        "7": {
+          "16": 260
+        },
+        "8": {
+          "16": 260
+        },
+        "9": {
+          "16": 260
+        }
+      },
+      "serie_hilbert": "(1+2t+3t^2+4t^3+3t^4+2t^5+t^6)/(1-t)",
+      "tabla_rep_por_punto": [
+        {
+          "count": 1,
+          "det_R": 1,
+          "perfil": "(1,1,1,1)",
+          "traza_I": {
+            "10": 50,
+            "6": 12,
+            "7": 20,
+            "8": 29,
+            "9": 39
+          },
+          "traza_R": 16
+        },
+        {
+          "count": 6,
+          "det_R": 1,
+          "perfil": "(1,1,2)",
+          "traza_I": {
+            "10": 2,
+            "6": 0,
+            "7": 0,
+            "8": 1,
+            "9": 1
+          },
+          "traza_R": 4
+        },
+        {
+          "count": 8,
+          "det_R": 1,
+          "perfil": "(1,3)",
+          "traza_I": {
+            "10": -1,
+            "6": 0,
+            "7": -1,
+            "8": -1,
+            "9": 0
+          },
+          "traza_R": 1
+        },
+        {
+          "count": 3,
+          "det_R": 1,
+          "perfil": "(2,2)",
+          "traza_I": {
+            "10": 6,
+            "6": 4,
+            "7": -4,
+            "8": 5,
+            "9": -5
+          },
+          "traza_R": 0
+        },
+        {
+          "count": 6,
+          "det_R": 1,
+          "perfil": "(4)",
+          "traza_I": {
+            "10": 0,
+            "6": 0,
+            "7": 0,
+            "8": 1,
+            "9": -1
+          },
+          "traza_R": 0
+        }
+      ],
+      "traza_I_global_esperada": {
+        "10": {
+          "-1": 2080,
+          "0": 1560,
+          "2": 1560,
+          "50": 260,
+          "6": 780
+        },
+        "6": {
+          "0": 5200,
+          "12": 260,
+          "4": 780
+        },
+        "7": {
+          "-1": 2080,
+          "-4": 780,
+          "0": 3120,
+          "20": 260
+        },
+        "8": {
+          "-1": 2080,
+          "1": 3120,
+          "29": 260,
+          "5": 780
+        },
+        "9": {
+          "-1": 1560,
+          "-5": 780,
+          "0": 2080,
+          "1": 1560,
+          "39": 260
+        }
+      },
+      "traza_I_global_observada": {
+        "10": {
+          "-1": 2080,
+          "0": 1560,
+          "2": 1560,
+          "50": 260,
+          "6": 780
+        },
+        "6": {
+          "0": 5200,
+          "12": 260,
+          "4": 780
+        },
+        "7": {
+          "-1": 2080,
+          "-4": 780,
+          "0": 3120,
+          "20": 260
+        },
+        "8": {
+          "-1": 2080,
+          "1": 3120,
+          "29": 260,
+          "5": 780
+        },
+        "9": {
+          "-1": 1560,
+          "-5": 780,
+          "0": 2080,
+          "1": 1560,
+          "39": 260
+        }
+      },
+      "traza_R_global_esperada": {
+        "0": 2340,
+        "1": 2080,
+        "16": 260,
+        "4": 1560
+      },
+      "traza_R_global_observada": {
+        "10": {
+          "0": 2340,
+          "1": 2080,
+          "16": 260,
+          "4": 1560
+        },
+        "6": {
+          "0": 2340,
+          "1": 2080,
+          "16": 260,
+          "4": 1560
+        },
+        "7": {
+          "0": 2340,
+          "1": 2080,
+          "16": 260,
+          "4": 1560
+        },
+        "8": {
+          "0": 2340,
+          "1": 2080,
+          "16": 260,
+          "4": 1560
+        },
+        "9": {
+          "0": 2340,
+          "1": 2080,
+          "16": 260,
+          "4": 1560
+        }
+      }
+    },
+    "condiciones": {
+      "S33_260": true,
+      "S33_cerrada_reciproco_signo": true,
+      "S33_disjunta_explorados_31_y_post": true,
+      "S33_disjunta_previa_2854": true,
+      "accion_Td_sobre_puntos_permutacion": true,
+      "dimensiones_d0_d14": true,
+      "hilbert_d0_d11": true,
+      "koszul_identidad_d8_d11": true,
+      "rangos_mapa_d8_d11": true,
+      "representacion_Td_d6_d10": true,
+      "resolucion_minima_exacta": true
+    },
+    "veredicto": "H_UNIFORMIDAD_RANGO_MAYOR_33_VERIFICADA"
+  },
+  "motor": {
+    "exploracion_previa_no_confirmatoria": {
+      "recibo": "resultados/exploracion_caracter_w_32.json",
+      "script": "exploracion_caracter_w_32.py",
+      "sha256": "f0148f8d6f4e550ba6df1e6b041383c41eb84909725e363fd7de5aa611b40712",
+      "sha256_recibo": "c785254621b872dcd642222eb6bc30e6e99fb1e72bb1de1f81980f5195d9487d"
+    },
+    "hashes": {
+      "comun.py": {
+        "esperado": "442d29c052dc975e4b8dacae88d94a8b2e18b7ae82177f552da4948192107bb6",
+        "observado": "442d29c052dc975e4b8dacae88d94a8b2e18b7ae82177f552da4948192107bb6"
+      },
+      "exploracion_caracter_w_32.py": {
+        "esperado": "f0148f8d6f4e550ba6df1e6b041383c41eb84909725e363fd7de5aa611b40712",
+        "observado": "f0148f8d6f4e550ba6df1e6b041383c41eb84909725e363fd7de5aa611b40712"
+      },
+      "probe_conexiones26_z12.py": {
+        "esperado": "957c922c04692f269ca1a1881344195c2637e9236f7b47865f79b586489964d7",
+        "observado": "957c922c04692f269ca1a1881344195c2637e9236f7b47865f79b586489964d7"
+      },
+      "probe_conexiones27_z12.py": {
+        "esperado": "5b090a8c3b305c1e2100c197ccf36e4483abede4eda975f31a333c636d8fd0a0",
+        "observado": "5b090a8c3b305c1e2100c197ccf36e4483abede4eda975f31a333c636d8fd0a0"
+      },
+      "probe_conexiones28_z12.py": {
+        "esperado": "314528807d7973a0c2ea3e8b5652a251357f7eb7bec9f26de548ccb88d9554c1",
+        "observado": "314528807d7973a0c2ea3e8b5652a251357f7eb7bec9f26de548ccb88d9554c1"
+      },
+      "probe_conexiones29_z12.py": {
+        "esperado": "82e94067315590fee12fb7f7392552d716ed27d3a041d6fe4d91e59b7cbb5c88",
+        "observado": "82e94067315590fee12fb7f7392552d716ed27d3a041d6fe4d91e59b7cbb5c88"
+      },
+      "probe_conexiones30_z12.py": {
+        "esperado": "39ef36a345962a5cbfe103851d5506a88b33af76df911d05ae9bed3e4d3c0525",
+        "observado": "39ef36a345962a5cbfe103851d5506a88b33af76df911d05ae9bed3e4d3c0525"
+      },
+      "probe_conexiones31_z12.py": {
+        "esperado": "db680d6e56c5af21c155284162d15d676b9c2f6244797f367108f57e65d4f1ed",
+        "observado": "db680d6e56c5af21c155284162d15d676b9c2f6244797f367108f57e65d4f1ed"
+      },
+      "probe_conexiones32_z12.py": {
+        "esperado": "65c0f4617fbbf7c0ae2cd75c817bec6606a4df1f3c74644c006cd89fe99f312b",
+        "observado": "65c0f4617fbbf7c0ae2cd75c817bec6606a4df1f3c74644c006cd89fe99f312b"
+      },
+      "resultados/exploracion_caracter_w_32.json": {
+        "esperado": "c785254621b872dcd642222eb6bc30e6e99fb1e72bb1de1f81980f5195d9487d",
+        "observado": "c785254621b872dcd642222eb6bc30e6e99fb1e72bb1de1f81980f5195d9487d"
+      },
+      "resultados/probe_conexiones29_z12.json": {
+        "esperado": "3a427beae9006ba8f1b077db079d802bc50ec9b8511c5bfc1e419b32001bab8f",
+        "observado": "3a427beae9006ba8f1b077db079d802bc50ec9b8511c5bfc1e419b32001bab8f"
+      },
+      "resultados/probe_conexiones30_z12.json": {
+        "esperado": "24c0926ead9d9e194eaa8cd04504c2e22b97d47a21aca66f056815a9cd6ae771",
+        "observado": "24c0926ead9d9e194eaa8cd04504c2e22b97d47a21aca66f056815a9cd6ae771"
+      },
+      "resultados/probe_conexiones31_z12.json": {
+        "esperado": "ebebbe83fef71d196af758f18d3052669193448e1d79eb2b64c637bc535aba35",
+        "observado": "ebebbe83fef71d196af758f18d3052669193448e1d79eb2b64c637bc535aba35"
+      },
+      "resultados/probe_conexiones32_z12.json": {
+        "esperado": "be4caa9e5b2fca34c9ce72c32222f35b3b5dbaefebf64aaed203a74d7c38955d",
+        "observado": "be4caa9e5b2fca34c9ce72c32222f35b3b5dbaefebf64aaed203a74d7c38955d"
+      }
+    },
+    "importado": "probe_conexiones32_z12.py",
+    "nota": "P33 importa P32 (que importa P31, P30, P29, P28, P27 y P26, y este solo importa comun.py); no importa P6/P7/P14/P17/P19/P20/P21/P22/P23/P25."
+  },
+  "muestra": {
+    "R": 130,
+    "R_interseccion_R_reciproco": 0,
+    "R_reciproco": 130,
+    "S": 260,
+    "S_interseccion_S26": 0,
+    "S_interseccion_S27": 0,
+    "S_interseccion_S28": 0,
+    "S_interseccion_S29": 0,
+    "S_interseccion_S30": 0,
+    "S_interseccion_S31": 0,
+    "S_interseccion_S32": 0,
+    "S_interseccion_explorados_31": 0,
+    "S_interseccion_explorados_post_31": 0,
+    "S_interseccion_previa_1766": 0,
+    "S_interseccion_previa_2050": 0,
+    "S_interseccion_previa_2310": 0,
+    "S_interseccion_previa_2594": 0,
+    "S_interseccion_previa_2854": 0,
+    "S_interseccion_previa_962": 0,
+    "definicion_R": "31<=q<=40, 264<=|p|<=274, gcd(|p|,q)=1, p/q en D.",
+    "definicion_S": "R union R^R, reciproco normalizado con q'>0.",
+    "denominador_max": 274,
+    "denominador_min": 31,
+    "denominadores_conjunto_count": 21,
+    "explorados_31": [
+      [
+        -188,
+        1
+      ],
+      [
+        -187,
+        3
+      ],
+      [
+        -3,
+        2
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        137,
+        3
+      ],
+      [
+        141,
+        1
+      ],
+      [
+        143,
+        2
+      ],
+      [
+        151,
+        7
+      ],
+      [
+        181,
+        7
+      ],
+      [
+        187,
+        3
+      ],
+      [
+        188,
+        1
+      ],
+      [
+        189,
+        1
+      ],
+      [
+        191,
+        1
+      ],
+      [
+        191,
+        4
+      ],
+      [
+        193,
+        1
+      ],
+      [
+        194,
+        5
+      ],
+      [
+        197,
+        1
+      ],
+      [
+        198,
+        5
+      ],
+      [
+        199,
+        1
+      ]
+    ],
+    "explorados_post_31": [
+      [
+        205,
+        1
+      ]
+    ],
+    "numabs_conjunto_count": 21,
+    "numabs_max": 274,
+    "numabs_min": 31,
+    "paridades": {
+      "ambos_impares": 76,
+      "denominador_par": 92,
+      "numerador_par": 92
+    },
+    "signos": {
+      "+": 130,
+      "-": 130
+    }
+  },
+  "probe": "probe_conexiones33_z12",
+  "proposicion": {
+    "alcance_editorial": "No se modifica NOTA_2ADICO.md, SHA256SUMS.txt, custodia-toolkit ni recibos antiguos; no se anaden probes/recibos al manifiesto; no se integra 2.10/2.11; no se publica Faro/Cuerpo; no se cierra Pestana 3.",
+    "lectura": "La extension simbolica cierra el enunciado universal: para todo a en D, Q_x y Q_y son dos cuartas sin factor comun que se cortan transversalmente en los 16 puntos de X, de modo que X es una interseccion completa saturada con resolucion minima 0->S(-8)->S(-4)^2->S->R->0 y funcion de Hilbert 1,3,6,10,13,15,16,16,...; el lugar excepcional de gcd es vacio, y el unico lugar excepcional de la descripcion por 16 puntos distintos es la frontera B={0,1,-1,infinito}, fuera de D. Sobre S33 fresca se confirman ademas el caracter trivial de w con multiplicidad 1 en R_5 y la uniformidad en denominadores mayores. No se afirma nada sobre multiplicidades de interseccion en B, ni se identifica X con otra geometria, ni se publica nada.",
+    "tesis": [
+      "H_SATURACION_BEZOUT_33: sobre S33, para todo a en D se certifica gcd(Q_x,Q_y)=1, 16 puntos distintos de X, anulacion de Q_x,Q_y en X y r_d=16 con dim I_d=75,89,104 para d=12,13,14.",
+      "H_CARACTER_W_33: sobre S33, w es la unica relacion de grado 5 (r_5=15), es Td-equivariante e invariante bajo la accion firmada (caracter trivial), con traza R_5 por perfil (15,-1,3,-1,0) y multiplicidades trivial 1/signo 0 en R_5 (2/0 en Q^16).",
+      "H_UNIFORMIDAD_RANGO_MAYOR_33: sobre S33, con denominadores >=31, se reproducen Hilbert, Koszul exacto hasta grado 11, Betti minima (1,2,1) y las tablas de representacion de Td en grados 6..10.",
+      "H_RECIPROCIDAD_33: S33 se cierra en 130 pares reciprocos sin puntos fijos con signatura comun.",
+      "H_LUGAR_EXCEPCIONAL_33: simbolicamente gcd(Q_x,Q_y)=1 en todo P^1; la condicion de 16 puntos distintos es exactamente p q (p^2-q^2)!=0, con frontera {0,1,-1,infinito} y cardinales de union 10,4,4,7."
+    ],
+    "tipo": "probe_exploratorio_con_pre_registro"
+  },
+  "sellos": {
+    "intactos": true,
+    "verificados_antes": {
+      "archivo": "SHA256SUMS.txt",
+      "lineas": 20,
+      "ok": true,
+      "sha256_sums": "8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5"
+    },
+    "verificados_despues": {
+      "archivo": "SHA256SUMS.txt",
+      "lineas": 20,
+      "ok": true,
+      "sha256_sums": "8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5"
+    }
+  }
+}

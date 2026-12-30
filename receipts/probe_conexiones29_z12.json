@@ -1,0 +1,200 @@
+{
+  "autotest": {
+    "casos": 4,
+    "ok": true
+  },
+  "conclusiones": [
+    "S29: R=142, R^R=142, S=284, disjunta de 962 previos, S26 (256), S27 (276) y S28 (272); union previa 1766.",
+    "H_CONICAS_29: H_CONICAS_29_VERIFICADA.",
+    "H_AUTOMORFISMO_MODULI_29: H_AUTOMORFISMO_MODULI_29_VERIFICADA.",
+    "H_SOMBRA_TIPOS_29: H_SOMBRA_TIPOS_29_VERIFICADA."
+  ],
+  "definiciones": {
+    "H_AUTOMORFISMO_MODULI_29": "V(a) mantiene la estructura de 16 puntos en o1=12 y o2=4 con seis rectas ricas; Aut_{PGL(3,Q)}(V(a)) tiene orden 24 y coincide con Td ~= S4 (24 matrices monomiales que preservan el tetraedro o2). Para a,b en S29, V(a) y V(b) son proyectivamente equivalentes sobre Q sii b=+-a: V(a)=V(-a) como conjuntos y V(a)!=V(1/a); 142 pares distintos equivalentes y 142 clases de tamano 2.",
+    "H_CONICAS_29": "Conicas determinadas por 5-subconjuntos de rango 5 de V(a): 72 subconjuntos de rango 4 (4 puntos de una recta rica + 1) excluidos, 4296 de rango 5; 2458 conicas distintas. Histograma exacto por numero de puntos N y suavidad, y clasificacion de las 12 degeneradas N=7, 3 degeneradas N=8 (uniones de pares de rectas ricas), 3 suaves N=8 (diagonales (p^2+q^2) x_i^2 - q^2(suma de otras dos)=0) y 288 degeneradas N=6 (recta rica union recta simple disjunta, 48 por recta rica).",
+    "H_SOMBRA_TIPOS_29": "Reduccion modulo cada primo de frontera ell con tipo de orbita: para ell=2 segun paridad (un punto (4,12) o (4,0) en [1:1:1] mas tres puntos (0,4)); para ell impar segun ell|p, ell|q o ell|(p+-q), con T_ell, E_ell, V_ell y multiplicidades (m2,m1) exactas (1,0)/(0,2)/(0,4)/(1,3)."
+  },
+  "h_automorfismo_moduli_29": {
+    "agregado": {
+      "chequeos_v_dist_recip": 284,
+      "chequeos_v_igual_neg": 284,
+      "clases_equivalencia": 142,
+      "ejemplos_error": [],
+      "errores_equivalencia": 0,
+      "errores_estructura": 0,
+      "errores_mapas_td": 0,
+      "errores_td": 0,
+      "pares_eq_distintos_neg": 142,
+      "pares_eq_mapas_24": 142,
+      "pares_iguales_distintos": 142,
+      "pares_no_eq_distintos": 40044,
+      "pares_no_ordenados_chequeados": 40186,
+      "pares_noeq_mapas_0": 40044,
+      "puntos": 284,
+      "puntos_td_fiel_24": 284,
+      "td_preservaciones_totales": 6816
+    },
+    "condiciones": {
+      "S29_cerrada_reciproco_signo": true,
+      "S29_disjunta_previa_1766": true,
+      "clases_base_16": true,
+      "composicion_S29_284": true,
+      "equivalencia_solo_signo_142_pares": true,
+      "estructura_incidencia_estandar_29": true,
+      "td_24_preservan_y_accion_fiel": true
+    },
+    "veredicto": "H_AUTOMORFISMO_MODULI_29_VERIFICADA"
+  },
+  "h_conicas_29": {
+    "agregado": {
+      "conicas_globales": 698072,
+      "ejemplos_error": [],
+      "errores_deg6": 0,
+      "errores_deg6_pts": 0,
+      "errores_deg7": 0,
+      "errores_deg7_pts": 0,
+      "errores_deg8": 0,
+      "errores_deg8_pts": 0,
+      "errores_esperadas_especiales": 0,
+      "errores_hist": 0,
+      "errores_n": 0,
+      "errores_rank": 0,
+      "errores_smooth5": 0,
+      "errores_smooth6": 0,
+      "errores_smooth8": 0,
+      "errores_smooth8_pts": 0,
+      "errores_total": 0,
+      "histograma_esperado_por_punto": {
+        "5_suave": 2052,
+        "6_deg": 288,
+        "6_suave": 100,
+        "7_deg": 12,
+        "8_deg": 3,
+        "8_suave": 3
+      },
+      "histograma_global": {
+        "5_suave": 582768,
+        "6_deg": 81792,
+        "6_suave": 28400,
+        "7_deg": 3408,
+        "8_deg": 852,
+        "8_suave": 852
+      },
+      "puntos": 284,
+      "subconjuntos_genericos_fallidos": 0,
+      "subconjuntos_rank4_totales": 20448,
+      "subconjuntos_rank5_totales": 1220064
+    },
+    "condiciones": {
+      "S29_cerrada_reciproco_signo": true,
+      "S29_disjunta_previa_1766": true,
+      "clases_base_16": true,
+      "composicion_S29_284": true,
+      "especiales_deg7_deg8_smooth8_deg6": true,
+      "histograma_exacto": true,
+      "rank4_72_y_rank5_4296_por_punto": true,
+      "suaves_5_y_6_recuentos": true,
+      "total_2458_por_punto": true
+    },
+    "veredicto": "H_CONICAS_29_VERIFICADA"
+  },
+  "h_sombra_tipos_29": {
+    "agregado": {
+      "casos_por_categoria": {
+        "2_ambos_impares": 100,
+        "2_p_par": 92,
+        "2_q_par": 92,
+        "ell_impar_p": 308,
+        "ell_impar_pmasq_menosq": 844,
+        "ell_impar_q": 308
+      },
+      "casos_por_categoria_2": {
+        "2_ambos_impares": 100,
+        "2_p_par": 92,
+        "2_q_par": 92
+      },
+      "casos_por_categoria_impar": {
+        "ell_impar_p": 308,
+        "ell_impar_pmasq_menosq": 844,
+        "ell_impar_q": 308
+      },
+      "casos_sombra": 1744,
+      "ejemplos_error": [],
+      "errores_categoria": 0,
+      "errores_sombra": 0,
+      "errores_sombra_cero": 0,
+      "errores_sombra_totales": 0
+    },
+    "condiciones": {
+      "S29_cerrada_reciproco_signo": true,
+      "S29_disjunta_previa_1766": true,
+      "categorias_validas": true,
+      "clases_base_16": true,
+      "composicion_S29_284": true,
+      "mapa_orbita_exacto_por_caso": true,
+      "sin_imagenes_nulas": true,
+      "totales_m2_4_m1_12": true
+    },
+    "veredicto": "H_SOMBRA_TIPOS_29_VERIFICADA"
+  },
+  "motor": {
+    "importado": "probe_conexiones28_z12.py",
+    "nota": "P29 importa P28 (que importa P27 y P26, y este solo importa comun.py); no importa P6/P7/P14/P17/P19/P20/P21/P22/P23/P25.",
+    "sha256_comun": "442d29c052dc975e4b8dacae88d94a8b2e18b7ae82177f552da4948192107bb6",
+    "sha256_comun_esperado": "442d29c052dc975e4b8dacae88d94a8b2e18b7ae82177f552da4948192107bb6",
+    "sha256_p26": "957c922c04692f269ca1a1881344195c2637e9236f7b47865f79b586489964d7",
+    "sha256_p26_esperado": "957c922c04692f269ca1a1881344195c2637e9236f7b47865f79b586489964d7",
+    "sha256_p27": "5b090a8c3b305c1e2100c197ccf36e4483abede4eda975f31a333c636d8fd0a0",
+    "sha256_p27_esperado": "5b090a8c3b305c1e2100c197ccf36e4483abede4eda975f31a333c636d8fd0a0",
+    "sha256_p28": "314528807d7973a0c2ea3e8b5652a251357f7eb7bec9f26de548ccb88d9554c1",
+    "sha256_p28_esperado": "314528807d7973a0c2ea3e8b5652a251357f7eb7bec9f26de548ccb88d9554c1"
+  },
+  "muestra": {
+    "R": 142,
+    "R_interseccion_R_reciproco": 0,
+    "R_reciproco": 142,
+    "S": 284,
+    "S_interseccion_S26": 0,
+    "S_interseccion_S27": 0,
+    "S_interseccion_S28": 0,
+    "S_interseccion_previa_1766": 0,
+    "S_interseccion_previa_962": 0,
+    "definicion_R": "1<=q<=10, 177<=|p|<=187, gcd(|p|,q)=1, p/q en D.",
+    "definicion_S": "R union R^R, reciproco normalizado con q'>0.",
+    "paridades": {
+      "ambos_impares": 100,
+      "denominador_par": 92,
+      "numerador_par": 92
+    },
+    "signos": {
+      "+": 142,
+      "-": 142
+    }
+  },
+  "probe": "probe_conexiones29_z12",
+  "proposicion": {
+    "alcance_editorial": "No se modifica NOTA_2ADICO.md, SHA256SUMS.txt, custodia-toolkit ni recibos antiguos; no se anaden probes/recibos al manifiesto; no se integra 2.10/2.11; no se publica Faro/Cuerpo; no se cierra Pestana 3.",
+    "lectura": "La lectura amplia la configuracion de V(a) en tres frentes exactos: grado 2 (conicas y sus conicas especiales), grupo de simetria proyectiva finito Td y refinamiento orbitado de las sombras modulo primos de frontera. Las leyes se confirman o refutan exclusivamente sobre S29; no se afirma equivalencia con otras geometrias, no se extrapola a valores excepcionales pequenos y no se publica nada.",
+    "tesis": [
+      "H_CONICAS_29: sobre S29, las conicas determinadas por 5-subconjuntos de rango 5 de V(a) tienen histograma exacto 2052 suaves de 5; 100 suaves y 288 degeneradas de 6; 12 degeneradas de 7; 3 suaves y 3 degeneradas de 8; con las degeneradas de 7/8 y las suaves de 8 clasificadas como uniones de rectas ricas y conicas diagonales.",
+      "H_AUTOMORFISMO_MODULI_29: sobre S29, V(a) tiene estructura de incidencia estandar y Aut_{PGL(3,Q)}(V(a)) = Td ~= S4 de orden 24; V(a) es proyectivamente equivalente a V(b) sobre Q sii b=+-a, con V(a)=V(-a) y V(a)!=V(1/a).",
+      "H_SOMBRA_TIPOS_29: sobre S29, la reduccion modulo cada primo de frontera separa la contribucion de o2 y o1 y produce el mapa exacto de puntos imagen en P^2(F_ell) dependiendo solo de ell=2 y paridad, o ell impar dividiendo p, q, p-q o p+q."
+    ],
+    "tipo": "probe_exploratorio_con_pre_registro"
+  },
+  "sellos": {
+    "intactos": true,
+    "verificados_antes": {
+      "archivo": "SHA256SUMS.txt",
+      "lineas": 20,
+      "ok": true,
+      "sha256_sums": "8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5"
+    },
+    "verificados_despues": {
+      "archivo": "SHA256SUMS.txt",
+      "lineas": 20,
+      "ok": true,
+      "sha256_sums": "8c6187d7366df5985ed7073c94cb49677a5fd43866432a03127a7bebaea872a5"
+    }
+  }
+}

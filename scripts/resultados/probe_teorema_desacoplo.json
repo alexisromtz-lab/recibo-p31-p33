@@ -1,0 +1,1048 @@
+{
+  "120": {
+    "2_2_0_0": {
+      "A_condition": false,
+      "B_condition_unimodular": false,
+      "VF": {
+        "0": 5,
+        "1": 1
+      },
+      "coupling_old_radVF": {},
+      "equals_k01": true,
+      "equals_old_plus_radVF_all_k": true,
+      "missing_edges": 6,
+      "n_old_rows": 1196,
+      "nrad": 4,
+      "nvf": 6,
+      "old": {
+        "0": 1108,
+        "1": 88
+      },
+      "rad": {
+        "0": 4
+      },
+      "radVF": {
+        "0": 9,
+        "1": 1
+      },
+      "rankQ_old": 1196,
+      "rankQ_radVF": 10,
+      "rankQ_trunc": 1206,
+      "residual_old": 0,
+      "residual_radVF": 0,
+      "residual_trunc": 0,
+      "trunc": {
+        "0": 1117,
+        "1": 89
+      },
+      "v0": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ph2_1_pm2_0": {
+      "A_condition": false,
+      "B_condition_unimodular": false,
+      "VF": {
+        "0": 6
+      },
+      "coupling_old_radVF": {},
+      "equals_k01": true,
+      "equals_old_plus_radVF_all_k": true,
+      "missing_edges": 6,
+      "n_old_rows": 1196,
+      "nrad": 4,
+      "nvf": 6,
+      "old": {
+        "0": 1109,
+        "1": 87
+      },
+      "rad": {
+        "0": 4
+      },
+      "radVF": {
+        "0": 9,
+        "1": 1
+      },
+      "rankQ_old": 1196,
+      "rankQ_radVF": 10,
+      "rankQ_trunc": 1206,
+      "residual_old": 0,
+      "residual_radVF": 0,
+      "residual_trunc": 0,
+      "trunc": {
+        "0": 1118,
+        "1": 88
+      },
+      "v0": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "16": {
+    "condA": {
+      "A_unchanged": true,
+      "B_residual_entries": 0,
+      "B_zero": true,
+      "C_unchanged": true,
+      "VF_row_ops": [
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada"
+      ],
+      "block_diagonal": true,
+      "missing": 0,
+      "top_right_zero": true
+    }
+  },
+  "24": {
+    "hurwitz_axis": {
+      "condA": {
+        "A_unchanged": true,
+        "B_residual_entries": 0,
+        "B_zero": true,
+        "C_unchanged": true,
+        "VF_row_ops": [
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada"
+        ],
+        "block_diagonal": true,
+        "missing": 0,
+        "top_right_zero": true
+      }
+    },
+    "hurwitz_half": {
+      "condA": {
+        "A_unchanged": true,
+        "B_residual_entries": 0,
+        "B_zero": true,
+        "C_unchanged": true,
+        "VF_row_ops": [
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada"
+        ],
+        "block_diagonal": true,
+        "missing": 0,
+        "top_right_zero": true
+      }
+    },
+    "std_1100": {
+      "condA": {
+        "A_unchanged": true,
+        "B_residual_entries": 0,
+        "B_zero": true,
+        "C_unchanged": true,
+        "VF_row_ops": [
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada"
+        ],
+        "block_diagonal": true,
+        "missing": 0,
+        "top_right_zero": true
+      }
+    }
+  },
+  "5": {
+    "condA": {
+      "A_unchanged": true,
+      "B_residual_entries": 0,
+      "B_zero": true,
+      "C_unchanged": true,
+      "VF_row_ops": [
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada"
+      ],
+      "block_diagonal": true,
+      "missing": 0,
+      "top_right_zero": true
+    }
+  },
+  "600": {
+    "axis": {
+      "condA": {
+        "A_unchanged": true,
+        "B_residual_entries": 0,
+        "B_zero": true,
+        "C_unchanged": true,
+        "VF_row_ops": [
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada"
+        ],
+        "block_diagonal": true,
+        "missing": 0,
+        "top_right_zero": true
+      },
+      "t": {
+        "primitivas_independientes_de_t": true,
+        "t_values": [
+          "1/2",
+          "1/3",
+          "2/5",
+          "3/7"
+        ]
+      },
+      "vf_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ]
+      ]
+    },
+    "even": {
+      "condA": {
+        "A_unchanged": true,
+        "B_residual_entries": 0,
+        "B_zero": true,
+        "C_unchanged": true,
+        "VF_row_ops": [
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada"
+        ],
+        "block_diagonal": true,
+        "missing": 0,
+        "top_right_zero": true
+      },
+      "t": {
+        "primitivas_independientes_de_t": true,
+        "t_values": [
+          "1/2",
+          "1/3",
+          "2/5",
+          "3/7"
+        ]
+      },
+      "vf_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ]
+      ]
+    },
+    "half": {
+      "condA": {
+        "A_unchanged": true,
+        "B_residual_entries": 0,
+        "B_zero": true,
+        "C_unchanged": true,
+        "VF_row_ops": [
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada",
+          "restada"
+        ],
+        "block_diagonal": true,
+        "missing": 0,
+        "top_right_zero": true
+      },
+      "t": {
+        "primitivas_independientes_de_t": true,
+        "t_values": [
+          "1/2",
+          "1/3",
+          "2/5",
+          "3/7"
+        ]
+      },
+      "vf_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ]
+    }
+  },
+  "8cell_deformed": {
+    "condA": {
+      "A_unchanged": true,
+      "B_residual_entries": 42,
+      "B_zero": false,
+      "C_unchanged": true,
+      "VF_row_ops": [
+        "falta_arista",
+        "falta_arista",
+        "falta_arista",
+        "falta_arista",
+        "falta_arista",
+        "falta_arista"
+      ],
+      "block_diagonal": false,
+      "missing": 6,
+      "top_right_zero": true
+    },
+    "condB": {
+      "exact_block_diagonal": false,
+      "note": "ningun menor con det +-1",
+      "unimodular_minor": false
+    },
+    "n_missing": 6,
+    "perfiles": {
+      "2": {
+        "old": {
+          "0": 28
+        },
+        "radVF": {
+          "0": 9,
+          "4": 1
+        },
+        "trunc": {
+          "0": 38
+        },
+        "trunc_eq_sum": false
+      },
+      "3": {
+        "old": {
+          "0": 28
+        },
+        "radVF": {
+          "0": 10
+        },
+        "trunc": {
+          "0": 38
+        },
+        "trunc_eq_sum": true
+      },
+      "5": {
+        "old": {
+          "0": 28
+        },
+        "radVF": {
+          "0": 10
+        },
+        "trunc": {
+          "0": 38
+        },
+        "trunc_eq_sum": true
+      }
+    }
+  },
+  "8cell_regular": {
+    "condA": {
+      "A_unchanged": true,
+      "B_residual_entries": 24,
+      "B_zero": false,
+      "C_unchanged": true,
+      "VF_row_ops": [
+        "falta_arista",
+        "falta_arista",
+        "falta_arista",
+        "falta_arista",
+        "falta_arista",
+        "falta_arista"
+      ],
+      "block_diagonal": false,
+      "missing": 6,
+      "top_right_zero": true
+    },
+    "condB": {
+      "B_zero_after": true,
+      "C_unchanged": true,
+      "exact_block_diagonal": true,
+      "had_B_nonzero": true,
+      "minor_cols": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        12
+      ],
+      "top_unchanged": true,
+      "unimodular_minor": true
+    },
+    "n_missing": 6,
+    "perfiles": {
+      "2": {
+        "old": {
+          "0": 28
+        },
+        "radVF": {
+          "0": 10
+        },
+        "trunc": {
+          "0": 38
+        },
+        "trunc_eq_sum": true
+      },
+      "3": {
+        "old": {
+          "0": 28
+        },
+        "radVF": {
+          "0": 10
+        },
+        "trunc": {
+          "0": 38
+        },
+        "trunc_eq_sum": true
+      },
+      "5": {
+        "old": {
+          "0": 28
+        },
+        "radVF": {
+          "0": 10
+        },
+        "trunc": {
+          "0": 38
+        },
+        "trunc_eq_sum": true
+      }
+    }
+  },
+  "K": 6,
+  "K5_deformed": {
+    "condA": {
+      "A_unchanged": true,
+      "B_residual_entries": 0,
+      "B_zero": true,
+      "C_unchanged": true,
+      "VF_row_ops": [
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada"
+      ],
+      "block_diagonal": true,
+      "missing": 0,
+      "top_right_zero": true
+    },
+    "perfiles": {
+      "2": {
+        "old": {
+          "0": 5,
+          "1": 1
+        },
+        "radVF": {
+          "0": 9,
+          "2": 1
+        },
+        "trunc": {
+          "0": 14,
+          "1": 1,
+          "2": 1
+        },
+        "trunc_eq_sum": true
+      },
+      "3": {
+        "old": {
+          "0": 6
+        },
+        "radVF": {
+          "0": 9,
+          "1": 1
+        },
+        "trunc": {
+          "0": 15,
+          "1": 1
+        },
+        "trunc_eq_sum": true
+      },
+      "5": {
+        "old": {
+          "0": 5,
+          "1": 1
+        },
+        "radVF": {
+          "0": 9,
+          "2": 1
+        },
+        "trunc": {
+          "0": 14,
+          "1": 1,
+          "2": 1
+        },
+        "trunc_eq_sum": true
+      }
+    }
+  },
+  "K5_missing_1_2": {
+    "condA": {
+      "A_unchanged": true,
+      "B_residual_entries": 8,
+      "B_zero": false,
+      "C_unchanged": true,
+      "VF_row_ops": [
+        "falta_arista",
+        "restada",
+        "restada",
+        "restada",
+        "restada",
+        "restada"
+      ],
+      "block_diagonal": false,
+      "missing": 1,
+      "top_right_zero": true
+    },
+    "n_missing": 1,
+    "perfiles": {
+      "2": {
+        "old": {
+          "0": 5
+        },
+        "radVF": {
+          "0": 9,
+          "2": 1
+        },
+        "trunc": {
+          "0": 14,
+          "1": 1
+        },
+        "trunc_eq_sum": false
+      },
+      "3": {
+        "old": {
+          "0": 5
+        },
+        "radVF": {
+          "0": 9,
+          "1": 1
+        },
+        "trunc": {
+          "0": 14,
+          "1": 1
+        },
+        "trunc_eq_sum": true
+      },
+      "5": {
+        "old": {
+          "0": 4,
+          "1": 1
+        },
+        "radVF": {
+          "0": 9,
+          "2": 1
+        },
+        "trunc": {
+          "0": 13,
+          "1": 2
+        },
+        "trunc_eq_sum": false
+      }
+    }
+  },
+  "fecha": "2026-12-28",
+  "probe": "teorema_desacoplo",
+  "veredicto": {
+    "120_falla_en_k1": false,
+    "120_radVF_no_unimodular": true,
+    "120_trunc_falla_vs_old_plus_radVF": false,
+    "16_A_block_diag": true,
+    "24_tres_modelos_A_block_diag": true,
+    "5_A_block_diag": true,
+    "600_tres_orbitas_A_block_diag": true,
+    "600_tres_orbitas_B_zero": true,
+    "8cell_deformed_no_B": true,
+    "8cell_regular_B_elimina": true,
+    "K5_deformed_A_block_diag": true,
+    "K5_deformed_p2_p3_p5_sum": true,
+    "K5_missing_rompe_A": true
+  }
+}

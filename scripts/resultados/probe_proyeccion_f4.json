@@ -1,0 +1,457 @@
+{
+  "campo_residuo": "F4 = F2[phi]/(phi^2+phi+1)",
+  "casos": {
+    "120": {
+      "aristas_por_colores": {
+        "01ww2|01ww2": 36,
+        "01ww2|10w2w": 48,
+        "01ww2|1111": 144,
+        "01ww2|1w0w2": 48,
+        "01ww2|1w2w0": 48,
+        "01ww2|Z": 24,
+        "10w2w|10w2w": 36,
+        "10w2w|1111": 144,
+        "10w2w|1w0w2": 48,
+        "10w2w|1w2w0": 48,
+        "10w2w|Z": 24,
+        "1111|1111": 96,
+        "1111|1w0w2": 144,
+        "1111|1w2w0": 144,
+        "1w0w2|1w0w2": 36,
+        "1w0w2|1w2w0": 48,
+        "1w0w2|Z": 24,
+        "1w2w0|1w2w0": 36,
+        "1w2w0|Z": 24
+      },
+      "dots_entre_puntos": {
+        "0": 10
+      },
+      "fibra_cero": 24,
+      "multiplicidades": {
+        "01ww2": 96,
+        "10w2w": 96,
+        "1111": 192,
+        "1w0w2": 96,
+        "1w2w0": 96
+      },
+      "n_vertices": 600,
+      "nombre": "120",
+      "normas_q": {
+        "0": 5
+      },
+      "puntos_proyectivos": 5,
+      "rango_F4": 2,
+      "rectas_triples": [
+        [
+          "1111",
+          "1w0w2",
+          "1w2w0"
+        ],
+        [
+          "10w2w",
+          "1111",
+          "1w0w2"
+        ],
+        [
+          "01ww2",
+          "1111",
+          "1w0w2"
+        ],
+        [
+          "10w2w",
+          "1w0w2",
+          "1w2w0"
+        ],
+        [
+          "01ww2",
+          "1w0w2",
+          "1w2w0"
+        ],
+        [
+          "01ww2",
+          "10w2w",
+          "1w0w2"
+        ],
+        [
+          "10w2w",
+          "1111",
+          "1w2w0"
+        ],
+        [
+          "01ww2",
+          "1111",
+          "1w2w0"
+        ],
+        [
+          "01ww2",
+          "10w2w",
+          "1111"
+        ],
+        [
+          "01ww2",
+          "10w2w",
+          "1w2w0"
+        ]
+      ],
+      "tipo_proyectivo": "recta_isotropa_PG(1,4)",
+      "trios_colineales": 10
+    },
+    "16": {
+      "aristas_por_colores": {
+        "0001|0010": 4,
+        "0001|0100": 4,
+        "0001|1000": 4,
+        "0010|0100": 4,
+        "0010|1000": 4,
+        "0100|1000": 4
+      },
+      "dots_entre_puntos": {
+        "0": 6
+      },
+      "fibra_cero": 0,
+      "multiplicidades": {
+        "0001": 2,
+        "0010": 2,
+        "0100": 2,
+        "1000": 2
+      },
+      "n_vertices": 8,
+      "nombre": "16",
+      "normas_q": {
+        "1": 4
+      },
+      "puntos_proyectivos": 4,
+      "rango_F4": 4,
+      "tipo_proyectivo": "marco_ortogonal_PG(3,4)",
+      "trios_colineales": 0
+    },
+    "24_hurwitz": {
+      "aristas_por_colores": {
+        "1111|1111": 32,
+        "1111|Z": 64
+      },
+      "dots_entre_puntos": {},
+      "fibra_cero": 8,
+      "multiplicidades": {
+        "1111": 16
+      },
+      "n_vertices": 24,
+      "nombre": "24_hurwitz",
+      "normas_q": {
+        "0": 1
+      },
+      "puntos_proyectivos": 1,
+      "rango_F4": 1,
+      "tipo_proyectivo": "punto_isotropo_unico"
+    },
+    "24_std": {
+      "aristas_por_colores": {
+        "0011|0101": 8,
+        "0011|0110": 8,
+        "0011|1001": 8,
+        "0011|1010": 8,
+        "0101|0110": 8,
+        "0101|1001": 8,
+        "0101|1100": 8,
+        "0110|1010": 8,
+        "0110|1100": 8,
+        "1001|1010": 8,
+        "1001|1100": 8,
+        "1010|1100": 8
+      },
+      "dots_entre_puntos": {
+        "0": 3,
+        "1": 12
+      },
+      "fibra_cero": 0,
+      "multiplicidades": {
+        "0011": 4,
+        "0101": 4,
+        "0110": 4,
+        "1001": 4,
+        "1010": 4,
+        "1100": 4
+      },
+      "n_vertices": 24,
+      "nombre": "24_std",
+      "normas_q": {
+        "0": 6
+      },
+      "puntos_proyectivos": 6,
+      "rango_F4": 3,
+      "rectas_triples": [
+        [
+          "0110",
+          "1010",
+          "1100"
+        ],
+        [
+          "0101",
+          "1001",
+          "1100"
+        ],
+        [
+          "0011",
+          "1001",
+          "1010"
+        ],
+        [
+          "0011",
+          "0101",
+          "0110"
+        ]
+      ],
+      "tipo_proyectivo": "cuadrilatero_completo_PG(2,4)",
+      "trios_colineales": 4
+    },
+    "5": {
+      "aristas_por_colores": {
+        "0001|0010": 1,
+        "0001|0100": 1,
+        "0001|1000": 1,
+        "0001|Z": 1,
+        "0010|0100": 1,
+        "0010|1000": 1,
+        "0010|Z": 1,
+        "0100|1000": 1,
+        "0100|Z": 1,
+        "1000|Z": 1
+      },
+      "dots_entre_puntos": {
+        "0": 6
+      },
+      "fibra_cero": 1,
+      "multiplicidades": {
+        "0001": 1,
+        "0010": 1,
+        "0100": 1,
+        "1000": 1
+      },
+      "n_vertices": 5,
+      "nombre": "5",
+      "normas_q": {
+        "1": 4
+      },
+      "puntos_proyectivos": 4,
+      "rango_F4": 4,
+      "tipo_proyectivo": "marco_ortogonal_mas_cero",
+      "trios_colineales": 0
+    },
+    "600": {
+      "aristas_por_colores": {
+        "01ww2|01ww2": 36,
+        "01ww2|10w2w": 48,
+        "01ww2|1111": 48,
+        "01ww2|1w0w2": 48,
+        "01ww2|1w2w0": 48,
+        "01ww2|Z": 24,
+        "10w2w|10w2w": 36,
+        "10w2w|1111": 48,
+        "10w2w|1w0w2": 48,
+        "10w2w|1w2w0": 48,
+        "10w2w|Z": 24,
+        "1111|1w0w2": 48,
+        "1111|1w2w0": 48,
+        "1w0w2|1w0w2": 36,
+        "1w0w2|1w2w0": 48,
+        "1w0w2|Z": 24,
+        "1w2w0|1w2w0": 36,
+        "1w2w0|Z": 24
+      },
+      "dots_entre_puntos": {
+        "0": 10
+      },
+      "fibra_cero": 8,
+      "multiplicidades": {
+        "01ww2": 24,
+        "10w2w": 24,
+        "1111": 16,
+        "1w0w2": 24,
+        "1w2w0": 24
+      },
+      "n_vertices": 120,
+      "nombre": "600",
+      "normas_q": {
+        "0": 5
+      },
+      "puntos_proyectivos": 5,
+      "rango_F4": 2,
+      "rectas_triples": [
+        [
+          "10w2w",
+          "1w0w2",
+          "1w2w0"
+        ],
+        [
+          "1111",
+          "1w0w2",
+          "1w2w0"
+        ],
+        [
+          "01ww2",
+          "1w0w2",
+          "1w2w0"
+        ],
+        [
+          "10w2w",
+          "1111",
+          "1w0w2"
+        ],
+        [
+          "01ww2",
+          "10w2w",
+          "1w0w2"
+        ],
+        [
+          "01ww2",
+          "1111",
+          "1w0w2"
+        ],
+        [
+          "10w2w",
+          "1111",
+          "1w2w0"
+        ],
+        [
+          "01ww2",
+          "10w2w",
+          "1w2w0"
+        ],
+        [
+          "01ww2",
+          "1111",
+          "1w2w0"
+        ],
+        [
+          "01ww2",
+          "10w2w",
+          "1111"
+        ]
+      ],
+      "tipo_proyectivo": "recta_isotropa_PG(1,4)",
+      "trios_colineales": 10
+    },
+    "8": {
+      "aristas_por_colores": {
+        "1111|1111": 32
+      },
+      "dots_entre_puntos": {},
+      "fibra_cero": 0,
+      "multiplicidades": {
+        "1111": 16
+      },
+      "n_vertices": 16,
+      "nombre": "8",
+      "normas_q": {
+        "0": 1
+      },
+      "puntos_proyectivos": 1,
+      "rango_F4": 1,
+      "tipo_proyectivo": "punto_isotropo_unico"
+    }
+  },
+  "familias_120": {
+    "familias": {
+      "(2,2,0,0)": {
+        "imagenes": {
+          "Z": 24
+        },
+        "n": 24
+      },
+      "(2,ph,1,pm1)": {
+        "imagenes": {
+          "01w2w": 48,
+          "10ww2": 48,
+          "1w20w": 48,
+          "1ww20": 48
+        },
+        "n": 192
+      },
+      "(ph,ph,ph,pm2)": {
+        "imagenes": {
+          "1111": 64
+        },
+        "n": 64
+      },
+      "(ph2,1,pm2,0)": {
+        "imagenes": {
+          "01w2w": 24,
+          "10ww2": 24,
+          "1w20w": 24,
+          "1ww20": 24
+        },
+        "n": 96
+      },
+      "(ph2,pm1^3)": {
+        "imagenes": {
+          "1111": 64
+        },
+        "n": 64
+      },
+      "(s5,1,1,1)": {
+        "imagenes": {
+          "1111": 64
+        },
+        "n": 64
+      },
+      "(s5,ph,pm1,0)": {
+        "imagenes": {
+          "01w2w": 24,
+          "10ww2": 24,
+          "1w20w": 24,
+          "1ww20": 24
+        },
+        "n": 96
+      }
+    },
+    "total_bruto": 600,
+    "total_unico": 600
+  },
+  "fecha": "2026-12-28",
+  "orbita_24_hurwitz": {
+    "axis": {
+      "imagenes": {
+        "Z": 8
+      },
+      "n": 8
+    },
+    "half": {
+      "imagenes": {
+        "1111": 16
+      },
+      "n": 16
+    }
+  },
+  "orbita_600": {
+    "axis": {
+      "imagenes": {
+        "Z": 8
+      },
+      "n": 8
+    },
+    "even": {
+      "imagenes": {
+        "01ww2": 24,
+        "10w2w": 24,
+        "1w0w2": 24,
+        "1w2w0": 24
+      },
+      "n": 96
+    },
+    "half": {
+      "imagenes": {
+        "1111": 16
+      },
+      "n": 16
+    }
+  },
+  "probe": "proyeccion_f4",
+  "rutas_abiertas": [
+    "600/120: recta isotropa PG(1,4) (5 puntos); las 3 orbitas de v0 caen en 0 (axis, 8), 1111 (half, 16) y los otros 4 puntos (even, 24 c/u).",
+    "24 std: cuadrilatero completo en PG(2,4) (6 puntos, 4 rectas triples; cociente de aristas K6 menos un matching de 3 pares); 24 Hurwitz: 1 punto isotropo + fibra cero 8; 8: 1 punto isotropo; 16: marco ortogonal de 4 puntos no isotropos; 5: cero + marco.",
+    "Torre de lifting 2-adico: mod 2 colapsa a PG(1,4)/cuadrilatero; mod 4 y mod 2^K levantan las aristas y los factores de Smith. Hipotesis: las condiciones A/B y la anomalia de la 120 se entienden por la geometria de fibras/lifting de esta sombra.",
+    "El cociente GF(4) de §2.6 (dim 12 en axis, dim 3 en half/even) puede ser un invariante de la fibra proyectiva sobre v0: fibra cero (8), punto 1111 (16) vs punto de la recta (24); test directo de rango de tangentes y del mapa de suma.",
+    "Simetria H4 -> PG(1,4): el grupo de rotaciones actua sobre los 5 puntos de la recta (imagen A5/S5); comparar subgrupos estabilizadores de las orbitas con los rangos 2-adicos y el cociente GF(4).",
+    "Puente con Frank-Kasper: proyectar los reticulos canonicos A15/C15 modulo 2 y clasificar sus sombras F4 (puntos/rectas/cuadrilateros) antes de comparar perfiles 2-adicos."
+  ]
+}

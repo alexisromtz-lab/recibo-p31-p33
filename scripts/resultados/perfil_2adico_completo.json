@@ -1,0 +1,298 @@
+{
+  "120": {
+    "base": {
+      "K": 6,
+      "R": {
+        "1": 1112,
+        "2": 1200,
+        "3": 1200,
+        "4": 1200,
+        "5": 1200,
+        "6": 1200
+      },
+      "columnas": 2400,
+      "counts": {
+        "0": 1112,
+        "1": 88
+      },
+      "filas": 1200,
+      "objeto": "120 base",
+      "rankQ": 1200,
+      "rank_mod2": 1112,
+      "residual_ge_K": 0,
+      "segundos": 50.906
+    },
+    "trunc": {
+      "K": 6,
+      "R": {
+        "1": 1118,
+        "2": 1206,
+        "3": 1206,
+        "4": 1206,
+        "5": 1206,
+        "6": 1206
+      },
+      "columnas": 2412,
+      "counts": {
+        "0": 1118,
+        "1": 88
+      },
+      "filas": 1206,
+      "objeto": "120 trunc",
+      "rankQ": 1206,
+      "rank_mod2": 1118,
+      "residual_ge_K": 0,
+      "segundos": 77.258
+    }
+  },
+  "600": {
+    "base": {
+      "K": 6,
+      "R": {
+        "1": 285,
+        "2": 466,
+        "3": 470,
+        "4": 470,
+        "5": 470,
+        "6": 470
+      },
+      "columnas": 480,
+      "counts": {
+        "0": 285,
+        "1": 181,
+        "2": 4
+      },
+      "filas": 720,
+      "objeto": "600 base",
+      "rankQ": 470,
+      "rank_mod2": 285,
+      "residual_ge_K": 0,
+      "segundos": 1.275
+    },
+    "trunc": {
+      "K": 6,
+      "R": {
+        "1": 308,
+        "2": 501,
+        "3": 506,
+        "4": 508,
+        "5": 508,
+        "6": 508
+      },
+      "columnas": 524,
+      "counts": {
+        "0": 308,
+        "1": 193,
+        "2": 5,
+        "3": 2
+      },
+      "filas": 750,
+      "objeto": "600 trunc",
+      "rankQ": 508,
+      "rank_mod2": 308,
+      "residual_ge_K": 0,
+      "segundos": 1.608
+    }
+  },
+  "K": 6,
+  "cortes": "t=1/2",
+  "invarianza_filas_primitivas_t": {
+    "120": {
+      "filas": 1206,
+      "identicas_5_cortes": true
+    },
+    "600": {
+      "filas": 750,
+      "identicas_5_cortes": true
+    }
+  },
+  "normalizacion": "filas primitivas",
+  "racionales": [
+    {
+      "base": {
+        "K": 6,
+        "R": {
+          "1": 10,
+          "2": 10,
+          "3": 10,
+          "4": 10,
+          "5": 10,
+          "6": 10
+        },
+        "columnas": 20,
+        "counts": {
+          "0": 10
+        },
+        "filas": 10,
+        "objeto": "5-celda base",
+        "rankQ": 10,
+        "rank_mod2": 10,
+        "residual_ge_K": 0,
+        "segundos": 0.0
+      },
+      "trunc": {
+        "K": 6,
+        "R": {
+          "1": 16,
+          "2": 16,
+          "3": 16,
+          "4": 16,
+          "5": 16,
+          "6": 16
+        },
+        "columnas": 32,
+        "counts": {
+          "0": 16
+        },
+        "filas": 16,
+        "objeto": "5-celda trunc",
+        "rankQ": 16,
+        "rank_mod2": 16,
+        "residual_ge_K": 0,
+        "segundos": 0.0
+      }
+    },
+    {
+      "base": {
+        "K": 6,
+        "R": {
+          "1": 18,
+          "2": 21,
+          "3": 22,
+          "4": 22,
+          "5": 22,
+          "6": 22
+        },
+        "columnas": 32,
+        "counts": {
+          "0": 18,
+          "1": 3,
+          "2": 1
+        },
+        "filas": 24,
+        "objeto": "16-celda base",
+        "rankQ": 22,
+        "rank_mod2": 18,
+        "residual_ge_K": 0,
+        "segundos": 0.001
+      },
+      "trunc": {
+        "K": 6,
+        "R": {
+          "1": 30,
+          "2": 34,
+          "3": 36,
+          "4": 36,
+          "5": 36,
+          "6": 36
+        },
+        "columnas": 52,
+        "counts": {
+          "0": 30,
+          "1": 4,
+          "2": 2
+        },
+        "filas": 36,
+        "objeto": "16-celda trunc",
+        "rankQ": 36,
+        "rank_mod2": 30,
+        "residual_ge_K": 0,
+        "segundos": 0.002
+      }
+    },
+    {
+      "base": {
+        "K": 6,
+        "R": {
+          "1": 32,
+          "2": 32,
+          "3": 32,
+          "4": 32,
+          "5": 32,
+          "6": 32
+        },
+        "columnas": 64,
+        "counts": {
+          "0": 32
+        },
+        "filas": 32,
+        "objeto": "8-celda base",
+        "rankQ": 32,
+        "rank_mod2": 32,
+        "residual_ge_K": 0,
+        "segundos": 0.0
+      },
+      "trunc": {
+        "K": 6,
+        "R": {
+          "1": 38,
+          "2": 38,
+          "3": 38,
+          "4": 38,
+          "5": 38,
+          "6": 38
+        },
+        "columnas": 76,
+        "counts": {
+          "0": 38
+        },
+        "filas": 38,
+        "objeto": "8-celda trunc",
+        "rankQ": 38,
+        "rank_mod2": 38,
+        "residual_ge_K": 0,
+        "segundos": 0.0
+      }
+    },
+    {
+      "base": {
+        "K": 6,
+        "R": {
+          "1": 54,
+          "2": 74,
+          "3": 84,
+          "4": 86,
+          "5": 86,
+          "6": 86
+        },
+        "columnas": 96,
+        "counts": {
+          "0": 54,
+          "1": 20,
+          "2": 10,
+          "3": 2
+        },
+        "filas": 96,
+        "objeto": "24-celda base",
+        "rankQ": 86,
+        "rank_mod2": 54,
+        "residual_ge_K": 0,
+        "segundos": 0.008
+      },
+      "trunc": {
+        "K": 6,
+        "R": {
+          "1": 73,
+          "2": 90,
+          "3": 100,
+          "4": 102,
+          "5": 102,
+          "6": 102
+        },
+        "columnas": 124,
+        "counts": {
+          "0": 73,
+          "1": 17,
+          "2": 10,
+          "3": 2
+        },
+        "filas": 108,
+        "objeto": "24-celda trunc",
+        "rankQ": 102,
+        "rank_mod2": 73,
+        "residual_ge_K": 0,
+        "segundos": 0.013
+      }
+    }
+  ]
+}

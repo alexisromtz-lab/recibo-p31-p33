@@ -1,0 +1,609 @@
+{
+  "24": {
+    "hurwitz_axis": {
+      "VF": {
+        "0": 12
+      },
+      "base": {
+        "0": 54,
+        "1": 20,
+        "2": 10,
+        "3": 2
+      },
+      "coupling_old_radVF": {},
+      "exact_all_k_trunc_eq_old_plus_radVF": true,
+      "ok_k2_trunc_eq_old_plus_VF": true,
+      "ok_k2_trunc_eq_old_plus_radVF": true,
+      "old": {
+        "0": 53,
+        "1": 17,
+        "2": 10,
+        "3": 2
+      },
+      "pi": {
+        "VF": {
+          "c0": 12,
+          "c1": 0,
+          "residual_ge_2": 0,
+          "rq": 12
+        },
+        "rad_VF": {
+          "c0": 20,
+          "c1": 0,
+          "residual_ge_2": 0,
+          "rq": 20
+        }
+      },
+      "rad_VF": {
+        "0": 20
+      },
+      "ranks": {
+        "VF_r3": 12,
+        "VF_r5": 12,
+        "radVF_r3": 20,
+        "radVF_r5": 20,
+        "rq_VF": 12,
+        "rq_radVF": 20
+      },
+      "trunc": {
+        "0": 73,
+        "1": 17,
+        "2": 10,
+        "3": 2
+      },
+      "v0": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "vf_gf4": {
+        "H_dim": 4,
+        "VF_dot_v0_all_zero": true,
+        "indep_rad_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "quotient_dim": 8,
+        "radial_dot_v0_nonzero": 0,
+        "radial_dot_v0_zero": 8,
+        "rank_GF4_VF": 12,
+        "rank_GF4_radVF": 20,
+        "sum_covector_rank": 1,
+        "sum_covectors_orth_v0": true,
+        "sum_covectors_span_H": false
+      }
+    },
+    "hurwitz_half": {
+      "VF": {
+        "0": 7,
+        "1": 5
+      },
+      "base": {
+        "0": 54,
+        "1": 20,
+        "2": 10,
+        "3": 2
+      },
+      "coupling_old_radVF": {},
+      "exact_all_k_trunc_eq_old_plus_radVF": true,
+      "ok_k2_trunc_eq_old_plus_VF": true,
+      "ok_k2_trunc_eq_old_plus_radVF": true,
+      "old": {
+        "0": 50,
+        "1": 20,
+        "2": 10,
+        "3": 2
+      },
+      "pi": {
+        "VF": {
+          "c0": 12,
+          "c1": 0,
+          "residual_ge_2": 0,
+          "rq": 12
+        },
+        "rad_VF": {
+          "c0": 20,
+          "c1": 0,
+          "residual_ge_2": 0,
+          "rq": 20
+        }
+      },
+      "rad_VF": {
+        "0": 12,
+        "1": 8
+      },
+      "ranks": {
+        "VF_r3": 12,
+        "VF_r5": 12,
+        "radVF_r3": 20,
+        "radVF_r5": 20,
+        "rq_VF": 12,
+        "rq_radVF": 20
+      },
+      "trunc": {
+        "0": 62,
+        "1": 28,
+        "2": 10,
+        "3": 2
+      },
+      "v0": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vf_gf4": {
+        "H_dim": 3,
+        "VF_dot_v0_all_zero": true,
+        "indep_rad_indices": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        "quotient_dim": 5,
+        "radial_dot_v0_nonzero": 4,
+        "radial_dot_v0_zero": 4,
+        "rank_GF4_VF": 7,
+        "rank_GF4_radVF": 12,
+        "sum_covector_rank": 4,
+        "sum_covectors_orth_v0": false,
+        "sum_covectors_span_H": false
+      }
+    },
+    "std_1100": {
+      "VF": {
+        "0": 10,
+        "1": 2
+      },
+      "base": {
+        "0": 61,
+        "1": 18,
+        "2": 5,
+        "3": 2
+      },
+      "coupling_old_radVF": {},
+      "exact_all_k_trunc_eq_old_plus_radVF": true,
+      "ok_k2_trunc_eq_old_plus_VF": true,
+      "ok_k2_trunc_eq_old_plus_radVF": true,
+      "old": {
+        "0": 58,
+        "1": 17,
+        "2": 5,
+        "3": 2
+      },
+      "pi": {
+        "VF": {
+          "c0": 12,
+          "c1": 0,
+          "residual_ge_2": 0,
+          "rq": 12
+        },
+        "rad_VF": {
+          "c0": 20,
+          "c1": 0,
+          "residual_ge_2": 0,
+          "rq": 20
+        }
+      },
+      "rad_VF": {
+        "0": 18,
+        "1": 2
+      },
+      "ranks": {
+        "VF_r3": 12,
+        "VF_r5": 12,
+        "radVF_r3": 20,
+        "radVF_r5": 20,
+        "rq_VF": 12,
+        "rq_radVF": 20
+      },
+      "trunc": {
+        "0": 76,
+        "1": 19,
+        "2": 5,
+        "3": 2
+      },
+      "v0": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "vf_gf4": {
+        "H_dim": 3,
+        "VF_dot_v0_all_zero": true,
+        "indep_rad_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "quotient_dim": 8,
+        "radial_dot_v0_nonzero": 8,
+        "radial_dot_v0_zero": 0,
+        "rank_GF4_VF": 10,
+        "rank_GF4_radVF": 18,
+        "sum_covector_rank": 3,
+        "sum_covectors_orth_v0": false,
+        "sum_covectors_span_H": false
+      }
+    }
+  },
+  "600": {
+    "base": {
+      "0": 285,
+      "1": 181,
+      "2": 4
+    },
+    "orbit_sizes": {
+      "axis": 8,
+      "even": 96,
+      "half": 16
+    },
+    "orbitas": {
+      "axis": {
+        "VF": {
+          "0": 17,
+          "1": 10,
+          "2": 1,
+          "3": 2
+        },
+        "base": {
+          "0": 285,
+          "1": 181,
+          "2": 4
+        },
+        "coupling_old_radVF": {},
+        "exact_all_k_trunc_eq_old_plus_radVF": true,
+        "ok_k2_trunc_eq_old_plus_VF": true,
+        "ok_k2_trunc_eq_old_plus_radVF": true,
+        "old": {
+          "0": 283,
+          "1": 179,
+          "2": 4
+        },
+        "pi": {
+          "VF": {
+            "c0": 29,
+            "c1": 1,
+            "residual_ge_2": 0,
+            "rq": 30
+          },
+          "rad_VF": {
+            "c0": 41,
+            "c1": 1,
+            "residual_ge_2": 0,
+            "rq": 42
+          }
+        },
+        "rad_VF": {
+          "0": 29,
+          "1": 10,
+          "2": 1,
+          "3": 2
+        },
+        "ranks": {
+          "VF_r3": 30,
+          "VF_r5": 29,
+          "radVF_r3": 42,
+          "radVF_r5": 41,
+          "rq_VF": 30,
+          "rq_radVF": 42
+        },
+        "trunc": {
+          "0": 312,
+          "1": 189,
+          "2": 5,
+          "3": 2
+        },
+        "v0": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "v0_mod2": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "vf_gf4": {
+          "H_dim": 4,
+          "VF_dot_v0_all_zero": true,
+          "indep_rad_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "quotient_dim": 12,
+          "radial_dot_v0_nonzero": 0,
+          "radial_dot_v0_zero": 12,
+          "rank_GF4_VF": 17,
+          "rank_GF4_radVF": 29,
+          "sum_covector_rank": 2,
+          "sum_covectors_orth_v0": true,
+          "sum_covectors_span_H": false
+        }
+      },
+      "even": {
+        "VF": {
+          "0": 23,
+          "1": 4,
+          "2": 1,
+          "3": 2
+        },
+        "base": {
+          "0": 285,
+          "1": 181,
+          "2": 4
+        },
+        "coupling_old_radVF": {},
+        "exact_all_k_trunc_eq_old_plus_radVF": true,
+        "ok_k2_trunc_eq_old_plus_VF": true,
+        "ok_k2_trunc_eq_old_plus_radVF": true,
+        "old": {
+          "0": 282,
+          "1": 180,
+          "2": 4
+        },
+        "pi": {
+          "VF": {
+            "c0": 29,
+            "c1": 1,
+            "residual_ge_2": 0,
+            "rq": 30
+          },
+          "rad_VF": {
+            "c0": 41,
+            "c1": 1,
+            "residual_ge_2": 0,
+            "rq": 42
+          }
+        },
+        "rad_VF": {
+          "0": 26,
+          "1": 13,
+          "2": 1,
+          "3": 2
+        },
+        "ranks": {
+          "VF_r3": 30,
+          "VF_r5": 29,
+          "radVF_r3": 42,
+          "radVF_r5": 41,
+          "rq_VF": 30,
+          "rq_radVF": 42
+        },
+        "trunc": {
+          "0": 308,
+          "1": 193,
+          "2": 5,
+          "3": 2
+        },
+        "v0": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "v0_mod2": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "vf_gf4": {
+          "H_dim": 3,
+          "VF_dot_v0_all_zero": true,
+          "indep_rad_indices": [
+            0,
+            2,
+            9
+          ],
+          "quotient_dim": 3,
+          "radial_dot_v0_nonzero": 1,
+          "radial_dot_v0_zero": 11,
+          "rank_GF4_VF": 23,
+          "rank_GF4_radVF": 26,
+          "sum_covector_rank": 3,
+          "sum_covectors_orth_v0": false,
+          "sum_covectors_span_H": false
+        }
+      },
+      "half": {
+        "VF": {
+          "0": 20,
+          "1": 7,
+          "2": 2,
+          "3": 1
+        },
+        "base": {
+          "0": 285,
+          "1": 181,
+          "2": 4
+        },
+        "coupling_old_radVF": {},
+        "exact_all_k_trunc_eq_old_plus_radVF": true,
+        "ok_k2_trunc_eq_old_plus_VF": false,
+        "ok_k2_trunc_eq_old_plus_radVF": true,
+        "old": {
+          "0": 283,
+          "1": 179,
+          "2": 4
+        },
+        "pi": {
+          "VF": {
+            "c0": 29,
+            "c1": 1,
+            "residual_ge_2": 0,
+            "rq": 30
+          },
+          "rad_VF": {
+            "c0": 41,
+            "c1": 1,
+            "residual_ge_2": 0,
+            "rq": 42
+          }
+        },
+        "rad_VF": {
+          "0": 23,
+          "1": 16,
+          "2": 1,
+          "3": 2
+        },
+        "ranks": {
+          "VF_r3": 30,
+          "VF_r5": 29,
+          "radVF_r3": 42,
+          "radVF_r5": 41,
+          "rq_VF": 30,
+          "rq_radVF": 42
+        },
+        "trunc": {
+          "0": 306,
+          "1": 195,
+          "2": 5,
+          "3": 2
+        },
+        "v0": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "v0_mod2": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "vf_gf4": {
+          "H_dim": 3,
+          "VF_dot_v0_all_zero": true,
+          "indep_rad_indices": [
+            0,
+            1,
+            2
+          ],
+          "quotient_dim": 3,
+          "radial_dot_v0_nonzero": 0,
+          "radial_dot_v0_zero": 12,
+          "rank_GF4_VF": 20,
+          "rank_GF4_radVF": 23,
+          "sum_covector_rank": 2,
+          "sum_covectors_orth_v0": true,
+          "sum_covectors_span_H": false
+        }
+      }
+    }
+  },
+  "K": 6,
+  "fecha": "2026-12-28",
+  "probe": "orbitas_600_y_24",
+  "veredicto": {
+    "24_radVF_k_ge_2_estable": true,
+    "24_trunc_minus_base_k_ge_2_cero": true,
+    "600_VF_varia_por_orbita": true,
+    "600_c0_c1_varian_por_orbita": true,
+    "600_pi_sin_pi2_en_radVF": true,
+    "600_radVF_k2_recupera_1_2_y_2_3": true,
+    "600_trunc_eq_old_plus_VF_k_ge_2": false,
+    "600_trunc_eq_old_plus_radVF_exact_all_k": true,
+    "600_trunc_eq_old_plus_radVF_k_ge_2": true
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "GL3": {
+    "base": {
+      "counts": {
+        "0": 33,
+        "1": 3
+      },
+      "rankQ": 36,
+      "residual_ge_K": 0
+    },
+    "gl3": {
+      "counts": {
+        "0": 33,
+        "1": 3
+      },
+      "rankQ": 36,
+      "residual_ge_K": 0
+    },
+    "invariante": true
+  },
+  "K": 14,
+  "Z16_exacto_td": {
+    "E": 42,
+    "V": 16,
+    "convex": true,
+    "degrees": {
+      "5": 12,
+      "6": 4
+    },
+    "profile": {
+      "counts": {
+        "0": 32,
+        "1": 5,
+        "2": 1,
+        "3": 4
+      },
+      "rankQ": 42,
+      "residual_ge_K": 0
+    }
+  },
+  "fecha": "2026-12-28",
+  "modelos_fullereno": {
+    "C24-D6d": {
+      "1000": {
+        "E": 36,
+        "V": 14,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 2
+        },
+        "profile": {
+          "counts": {
+            "0": 34,
+            "1": 1,
+            "2": 1
+          },
+          "rankQ": 36,
+          "residual_ge_K": 0
+        }
+      },
+      "10000": {
+        "E": 36,
+        "V": 14,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 2
+        },
+        "profile": {
+          "counts": {
+            "0": 33,
+            "1": 3
+          },
+          "rankQ": 36,
+          "residual_ge_K": 0
+        }
+      },
+      "100000": {
+        "E": 36,
+        "V": 14,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 2
+        },
+        "profile": {
+          "counts": {
+            "0": 33,
+            "1": 3
+          },
+          "rankQ": 36,
+          "residual_ge_K": 0
+        }
+      },
+      "exacto_decimal": {
+        "E": 36,
+        "V": 14,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 2
+        },
+        "profile": {
+          "counts": {
+            "0": 33,
+            "1": 3
+          },
+          "rankQ": 36,
+          "residual_ge_K": 0
+        }
+      }
+    },
+    "C26-D3h": {
+      "1000": {
+        "E": 39,
+        "V": 15,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 3
+        },
+        "profile": {
+          "counts": {
+            "0": 34,
+            "1": 3,
+            "4": 2
+          },
+          "rankQ": 39,
+          "residual_ge_K": 0
+        }
+      },
+      "10000": {
+        "E": 39,
+        "V": 15,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 3
+        },
+        "profile": {
+          "counts": {
+            "0": 32,
+            "1": 5,
+            "3": 1,
+            "7": 1
+          },
+          "rankQ": 39,
+          "residual_ge_K": 0
+        }
+      },
+      "100000": {
+        "E": 39,
+        "V": 15,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 3
+        },
+        "profile": {
+          "counts": {
+            "0": 32,
+            "1": 5,
+            "3": 1,
+            "7": 1
+          },
+          "rankQ": 39,
+          "residual_ge_K": 0
+        }
+      },
+      "exacto_decimal": {
+        "E": 39,
+        "V": 15,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 3
+        },
+        "profile": {
+          "counts": {
+            "0": 32,
+            "1": 5,
+            "3": 1,
+            "7": 1
+          },
+          "rankQ": 39,
+          "residual_ge_K": 0
+        }
+      }
+    },
+    "C28-Td": {
+      "1000": {
+        "E": 42,
+        "V": 16,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 4
+        },
+        "profile": {
+          "counts": {
+            "0": 37,
+            "1": 2,
+            "2": 1,
+            "3": 1,
+            "6": 1
+          },
+          "rankQ": 42,
+          "residual_ge_K": 0
+        }
+      },
+      "10000": {
+        "E": 42,
+        "V": 16,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 4
+        },
+        "profile": {
+          "counts": {
+            "0": 36,
+            "1": 2,
+            "2": 3,
+            "3": 1
+          },
+          "rankQ": 42,
+          "residual_ge_K": 0
+        }
+      },
+      "100000": {
+        "E": 42,
+        "V": 16,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 4
+        },
+        "profile": {
+          "counts": {
+            "0": 33,
+            "1": 6,
+            "2": 2,
+            "6": 1
+          },
+          "rankQ": 42,
+          "residual_ge_K": 0
+        }
+      },
+      "exacto_decimal": {
+        "E": 42,
+        "V": 16,
+        "convex": true,
+        "degrees": {
+          "5": 12,
+          "6": 4
+        },
+        "profile": {
+          "counts": {
+            "0": 33,
+            "1": 6,
+            "2": 2,
+            "6": 1
+          },
+          "rankQ": 42,
+          "residual_ge_K": 0
+        }
+      }
+    }
+  },
+  "probe": "frank_kasper_deltahedra"
+}
